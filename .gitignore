@@ -1,0 +1,10 @@
+# Öğrencinin ilerlemesi yalnız onun bilgisayarında kalır
+ilerleme/
+
+# Geliştiricinin kişisel notları (eski ders defteri vb.)
+kisisel/
+
+# Aracın yerel ayarları (yerel kancalar ve komutlar mutlak yol içerir)
+.claude/
+CLAUDE.local.md
+.DS_Store
