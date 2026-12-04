@@ -78,7 +78,7 @@ durur; güncellemede silinmez.
 
 ## Dersler
 
-Ders planları `dersler/` klasöründe. Hazır olan: Ders 1 (deneniyor). Taslak sıra `gelistirme/PLAN.md` dosyasında.
+Ders planları `dersler/` klasöründe: Ders 1 (deneniyor), Ders 2 (taslak, denenmedi). Sıra `gelistirme/PLAN.md` dosyasında.
 
 ## Lisans
 

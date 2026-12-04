@@ -80,21 +80,25 @@ araştırma raporunda). Bu yüzden düzenli gelmek dersin içeriği kadar öneml
    değiştirmeyi önerir. (`AGENTS.md`'de.)
 6. **İlerleme görünür.** `durum` son 7 günde hangi günler ders yapıldığını da gösterir. (`AGENTS.md`'de.)
 
-## Ders sırası (taslak)
+## Ders sırası
 
-Eski kişisel ders defterinden (Kasım 2026, 6 ders) uyarlananlar işaretli. Her ders bir dosya: `dersler/NN-ad.md`.
-Bu sıra, amaç netleşmeden (2.12) yazıldı; yeniden kurulacak (Açık sorular 3).
+Karar 4.12 (Açık sorular 3'teki öneri). Eski kişisel ders defterinden (Kasım 2026, 6 ders) uyarlananlar işaretli.
+Her ders bir dosya: `dersler/NN-ad.md`. Ders 2 bilgi uydurmayı ve kaynağı işler; Ders 5 yapılan işin (metin,
+tablo, dosya) kontrolünü. İkisi çakışmasın.
 
-| # | Ders | Kaynak |
-|---|---|---|
-| 1 | Yapay zekâ seni neden unutuyor: oturum, bağlam, açılış dosyası | eski Ders 2 |
-| 2 | Bir işi iyi tarif etmek: ne, neden, bitti ne demek, ne zaman durulur | eski Ders 5 |
-| 3 | Yapılan işi kontrol etmek: "bitti" dediğinde neye bakarsın | yeni |
-| 4 | Kayıt tutmak: git, commit, push ne işe yarar | eski Ders 3 |
-| 5 | Maliyet: token nedir, nereye gider, nasıl okunur | eski Ders 6 |
-| 6 | Güvenlik: parola, anahtar, izin; yapay zekâya neyi verme | yeni |
-| 7 | Aynı anda birden çok oturum: kim neye dokunur | eski Ders 4 |
-| 8 | Kendi işinden bir proje: baştan sona (site, tablo, e-posta işi; öğrencinin seçimi) | eski Ders 1 (site) genişler |
+| # | Ders | Kaynak | Dosya |
+|---|---|---|---|
+| 1 | Yapay zekâ seni neden unutuyor: oturum, bağlam, açılış dosyası | eski Ders 2 | `01-hafiza.md` (deneniyor) |
+| 2 | Nasıl çalışır, neden uydurur: akla yatkın metin, kaynak, "bilmiyorum" izni | yeni | `02-uydurma.md` (taslak) |
+| 3 | Hangi iş verilir, hangisi verilmez | yeni | — |
+| 4 | Bir işi iyi tarif etmek: ne, neden, bitti ne demek, ne zaman durulur | eski Ders 5 | — |
+| 5 | Çıktıyı kontrol etmek: "bitti" dediğinde neye bakarsın | yeni | — |
+| 6 | Neyi paylaşmamalı: parola, anahtar, kişisel ve gizli iş bilgisi | yeni | — |
+| 7 | Sınırlar ve maliyet: token, kullanım hakkı, nereye gider | eski Ders 6 | — |
+| 8 | Sürekli öğrenmek: kendi kullanımını gözden geçirmek | yeni | — |
+
+Seçmeli (ajanla, dosyalarla çalışanlar için): dosyalarla çalışmak ve git (eski Ders 3), aynı anda birden çok oturum
+(eski Ders 4), kendi işinden baştan sona bir proje (eski Ders 1, site).
 
 ## İlk deneme notları (3–4 Aralık 2026, tanışma ve Ders 1)
 
@@ -143,10 +147,7 @@ geçerli).
 2. **Lisans:** konu bizim satmamız değil, başkalarının metinle ne yapabileceği. Öneri: ders metni CC BY-SA 4.0
    (herkes kopyalayıp kullanabilir; değiştirip dağıtan aynı lisansla açık paylaşmak ve kaynağı göstermek zorunda),
    kod çıkarsa MIT. Bağış her lisansla uyumlu.
-3. **Ders sırası:** amaç "doğru kullanmak ve sürekli öğrenmek" olunca çekirdek değişir. Öneri, çekirdek: neden
-   unutuyor (bugünkü Ders 1), nasıl çalışır ve neden uydurur, hangi iş verilir ve verilmez, işi iyi tarif etmek,
-   çıktıyı kontrol etmek, neyi paylaşmamalı, sınırlar ve maliyet, sürekli öğrenmek. Seçmeli (ajan kullananlar):
-   dosyalarla çalışmak ve git, aynı anda birden çok oturum, kendi işinden proje.
+3. ~~**Ders sırası**~~: karar verildi (4.12), yukarıdaki "Ders sırası".
 4. **Masaüstü uygulamaları:** hangileri klasördeki `AGENTS.md`/`CLAUDE.md`'yi okuyup `ilerleme/`'ye yazıyor (Claude
    masaüstü Code sekmesi, Cowork, Codex uygulaması, Antigravity)? Linux'ta masaüstü uygulaması olmayanlarda ne
    yapılır? Elle denenecek; denenmeyen README'de "denenmedi" yazar.
