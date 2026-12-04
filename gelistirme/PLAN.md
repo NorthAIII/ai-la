@@ -20,6 +20,9 @@ tarih deneme bitince kesinleşir.
 - **Deneme (2.12):** yayından önce geliştirilir ve en az 3–4 gün Kıvanç'la birlikte denenir. Dersin aksamaması için
   aşağıdaki "Günlük dersi aksatmamak" bölümü. **İkinci deneyen (4.12):** Kıvanç'ın Kıbrıs'taki bir arkadaşı, ~20 $'lık
   ücretli planla, sıfırdan (yabancı biri gibi) dener.
+- **Kişiye özel (4.12):** ders her öğrenciye seviyesine ve işine göre uyarlanır. Kıvanç'ın kendi denemesi ileri
+  seviyede ("seviyem yeni başlayana göre çok farklı"); kuralları ve akışı dener, yeni başlayanı temsil etmez.
+  Dersler yeni başlayana göre yazılır; yeni başlayan için asıl deneme ikinci deneyenle.
 - **Kitle (2.12):** yapay zekâya yeni başlayan, başlamayı düşünen ya da yöntemsiz kullanan kişi. Hedef "kendi
   sistemini kurmak" değil (o işi yapanlar var); yapay zekâyı doğru kullanmak ve sürekli öğrenmek. Çıkış noktası:
   Kıvanç 7 aydır kullanıyor, ne kadar doğru kullandığını ve kendini nasıl geliştireceğini bilmiyor.
