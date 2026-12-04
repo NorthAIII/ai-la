@@ -1,6 +1,6 @@
 # Ders 1: Yapay zekâ seni neden unutuyor?
 
-**Durum:** taslak (ilk öğrencide denenecek)
+**Durum:** taslak (ilk öğrencide deneniyor: konu ve uygulama 3.12'de denendi; sorular ve ödev bekliyor)
 
 ## Amaç
 
@@ -19,6 +19,8 @@ Ders sonunda öğrenci:
   başka araçlarda `AGENTS.md` gibi). Oraya yazılan her şey her oturumun başında masaya konur.
 - **Bu yüzden kısa tutulur:** açılış dosyası her oturumda yer kaplar. Uzun belgeler ayrı dosyada durur, açılış
   dosyası yalnız onların yerini söyler.
+- **Tahmin etme, ölç:** bir dosyanın kaç token tuttuğunu göz kararı söyleme; araç gösteriyorsa ölç. Türkçe metin
+  İngilizceden çok daha fazla token tutar; ilk denemede öğretmenin tahmini gerçeğin yarısı çıktı.
 - Araçların "hafıza" özelliği varsa (bazı sohbet uygulamalarında) bunun da sınırlı olduğunu, neyin
   hatırlanacağını aracın seçtiğini söyle. Güvenilir yol dosyadır.
 
@@ -31,31 +33,76 @@ Ders sonunda öğrenci:
 ## Uygulama
 
 Öğrenci kendi işi için 5–10 satırlık bir açılış dosyası yazar (öğretmen yardım eder, ama yazan öğrencidir):
-kim olduğu, işi, yapay zekâdan genelde ne istediği, kesin kuralları (biçim, dil, ton). Sonra yeni bir oturum
-açıp bir soruyla dosyanın okunduğunu birlikte görürler.
+kim olduğu, işi, yapay zekâdan genelde ne istediği, kesin kuralları (biçim, dil, ton).
+
+Dosya **bu ders klasörüne yazılmaz**: buradaki `CLAUDE.md` ve `AGENTS.md` öğretmenin kurallarıdır, üzerine
+yazılırsa ders bozulur. Öğrencinin kendi işi için kullandığı bir klasör seçilir (yoksa yeni bir klasör açılır) ve
+dosya oraya, kullandığı aracın okuduğu adla (`CLAUDE.md` ya da `AGENTS.md`) yazılır. Klasörle çalışmayan bir sohbet
+uygulamasında aynı metin projenin talimat alanına konur.
+
+Sonra öğrenci o klasörde **yeni** bir oturum açar: ders oturumu açık kalır, yeni oturum ayrı bir pencerede ya da
+sekmede başlar. Açık oturumu temizleyen bir komut (`/clear` gibi) önerme; o oturumdaki iş silinir. Araç bağlamı
+gösteren bir komut sunuyorsa (Claude Code'da `/context`) yeni oturumda ilk iş onu çalıştırır ve açılış dosyasının
+ne kadar yer tuttuğuna bakar. Sonra "Benim hakkımda ne biliyorsun?" gibi bir soru sorar. Gelen cevabı derse dönüp
+anlatır; dosyanın okunup okunmadığını birlikte yorumlarsınız.
 
 ## Soru havuzu
 
-Öğretmen her derste 3–5 tanesini seçer, şıkların yerini karıştırır.
+Öğretmen her derste 3–5 tanesini seçer, şıkların yerini karıştırır. Senaryoyu öğrencinin işine uyarlayabilir;
+doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez. Her şıkkın altındaki not öğretmen içindir,
+öğrenciye soruyla birlikte gösterilmez; cevaptan sonra düzeltmede kullanılır.
 
-1. Dün iki saat süren bir oturumda yapay zekâya müşteri listenin biçimini anlattın. Bugün yeni oturum açtın ve
-   biçimi bilmiyor. En olası sebep?
-   a) Yapay zekâ bozuldu, destek ekibine yazmalısın
-   b) Yeni oturum dünkü konuşmayı görmez; biçim bir dosyaya yazılmamıştı (doğru)
-   c) Biçimi çok kısa anlattın, daha uzun anlatsaydın hatırlardı
-   d) Abonelik paketin hafızayı kapsamıyor
-2. Açılış dosyana şirketin 40 sayfalık el kitabını koymak istiyorsun. En iyi yol?
-   a) Hepsini açılış dosyasına yapıştırmak, ne kadar çok bilgi o kadar iyi
-   b) El kitabını ayrı bir dosyada tutmak, açılış dosyasına "el kitabı şu dosyada, X işinde oku" yazmak (doğru)
-   c) Her oturumun başında el kitabını sohbete yapıştırmak
-   d) Hiç vermemek, yapay zekâ zaten bilir
-3. Uzun bir oturumun sonunda yapay zekâ, oturumun başında koyduğun bir kurala uymamaya başladı. Ne yaparsın?
-   a) Kuralı açılış dosyasına yazar, yeni oturum açarsın (doğru)
-   b) Aynı oturumda daha sert bir dille tekrar edersin
-   c) Aracı değiştirirsin
-   d) Kuralı kaldırırsın, demek ki gereksizmiş
-4. (Yazılı) Kendi işin için açılış dosyasına yazacağın üç kuralı yaz. Öğretmen her birini "uygulanabilir mi,
-   ölçülebilir mi" diye düzeltir.
+1. Dün uzun bir oturumda yapay zekâya müşteri listenin biçimini anlattın. Bugün yeni bir oturum açtın ve biçimi
+   bilmiyor. En olası sebep?
+   a) Uygulamanın hafıza ayarı kapalı, bu yüzden dünkü konuşma silindi
+      *Yanılgı: hafıza ayarı her şeyi tutar. Açık olsa da neyi tutacağını araç seçer; konuşma da silinmez,
+      yalnız yeni oturum onu görmez.*
+   b) Biçimi tek mesajda anlattın; birkaç kez tekrarlasaydın kalıcı olurdu
+      *Yanılgı: tekrar ederek ezberletmek. Model oturumlar arasında konuşmadan öğrenmez.*
+   c) Yeni oturum dünkü konuşmayı görmez ve biçim bir dosyaya yazılmadı (doğru)
+      *Her oturum boş masayla başlar; kalıcı olan yalnız açılışta okunan dosyalardır.*
+   d) Dünkü oturum çok uzadığı için kaydedilirken biçim kısmı kesildi
+      *Yanılgı: oturum sonunda bir "kayıt" yapılır. Uzun oturumda sıkıştırma olur, ama o oturumun içinde;
+      yeni oturuma hiçbir şey taşınmaz.*
+2. Şirketin 40 sayfalık el kitabının yapay zekâya her işte yardımcı olmasını istiyorsun. En iyi yol?
+   a) El kitabının tamamını açılış dosyasına koymak
+      *Yanılgı: ne kadar çok bilgi o kadar iyi. Açılış dosyası her oturumda masaya konur; uzun olursa yer
+      kaplar, kullanım hakkını harcar ve önemli kurallar arada kaybolur.*
+   b) Her oturumun başında el kitabını sohbete yapıştırmak
+      *Çalışır ama her gün emek ister, unutulur ve masayı baştan doldurur. Yarım çözüm.*
+   c) Uygulamanın hafızasına "el kitabını hatırla" diye bir kez söylemek
+      *Yanılgı: hafıza her şeyi tutar. Hafıza neyi ne kadar tutacağını kendisi seçer; 40 sayfayı tutmaz.*
+   d) Ayrı bir dosyada tutup açılış dosyasına yalnız yerini yazmak (doğru)
+      *Açılış dosyası kısa kalır, yapay zekâ gerektiğinde el kitabını açar.*
+3. Uzun bir oturumun sonunda yapay zekâ, oturumun başında koyduğun bir kurala uymamaya başladı. İş yarıda.
+   Ne yaparsın?
+   a) Kuralı açılış dosyasına yazar, işi yeni bir oturumda sürdürürsün (doğru)
+      *Uzun oturumda baştaki kâğıtlar sıkıştırılır ya da düşer. Kural dosyada olunca her yeni oturumun başında
+      masaya gelir.*
+   b) Aynı oturumda kuralı büyük harfle, "çok önemli" diyerek yeniden yazarsın
+      *Yanılgı: vurgu kalıcılık sağlar. Bir süre işe yarayabilir, ama masa doluyken kural yine düşer.*
+   c) Daha güçlü bir modele geçip aynı oturumda devam edersin
+      *Yanılgı: sorun modelin zekâsı. Sorun dolmuş masa; model değişse de aynı uzun konuşma okunur.*
+   d) Yapay zekâya kuralı neden unuttuğunu sorup açıklamasını beklersin
+      *Yanılgı: model kendi içini bilir. Sebebi göremez; makul görünen bir açıklama uydurabilir.*
+4. Açılış dosyana dört satır yazmayı düşünüyorsun. Hangisi oraya **en az** uyar?
+   a) "Raporlarda tarihleri gün.ay.yıl biçiminde yaz."
+      *Kalıcı biçim kuralı; tam açılış dosyasına göre.*
+   b) "Bugün öğleden sonraki toplantının sunumunu bitireceğiz." (doğru)
+      *Bir günlük iş. Dosyada kalırsa yarın ve sonraki günlerde yapay zekâyı yanlış yönlendirir; o günün
+      oturumunda söylenir.*
+   c) "Müşterilere yazarken 'siz' diye hitap et."
+      *Her yazışmada geçerli bir ton kuralı; açılış dosyasına uyar.*
+   d) "Fiyatları her zaman KDV hariç ver, KDV'yi ayrıca yaz."
+      *Kalıcı iş kuralı; açılış dosyasına uyar.*
+5. (Yazılı) Kendi işin için açılış dosyasına yazacağın üç kuralı yaz.
+   Öğretmen her kuralı şu üç ölçütle düzeltir ve hangisinin eksik olduğunu söyler:
+   - **Tek davranış:** kural tek bir şey söylüyor.
+   - **Kontrol edilebilir:** yapay zekânın uyup uymadığı çıktıya bakarak anlaşılıyor.
+   - **Kalıcı:** her oturumda geçerli, bir günlük iş değil; parola ya da müşteri adı gibi gizli bilgi içermiyor.
+
+   İyi örnek: "Tarihleri 03.12.2026 biçiminde yaz." Zayıf örnekler: "Profesyonel ol" (kontrol edilemez),
+   "Bugünkü raporu bitir" (kalıcı değil), "Kısa, net ve Türkçe yaz, tablo kullan" (dört kural bir arada).
 
 ## Ödev
 

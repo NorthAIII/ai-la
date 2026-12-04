@@ -1,8 +1,13 @@
-# Yapay Zekâ Eğitimi
+# Kendi Yapay Zekânla
 
-> **Durum:** geliştiriliyor (Aralık 2026). Henüz kullanıma hazır değil.
+> **Durum:** deneme aşamasında (Aralık 2026). Ders 1 hazır ve deneniyor; sonraki dersler yazılıyor.
 
 Kendi bilgisayarında, kendi yapay zekâ aboneliğinle ve kendi işinin üzerinden öğren. Ücretsiz ve açık.
+
+## Kimin için
+
+Yapay zekâyı yeni kullanmaya başlayan, başlamayı düşünen ya da yöntemsiz ("bodoslama") kullanan herkes. Amaç,
+zaten kullandığın yapay zekâyı doğru kullanmak ve kendini sürekli geliştirmek. Yazılımcı olman gerekmez.
 
 ## Neden
 
@@ -13,30 +18,67 @@ yanlış gittiğini görmek. Bu depo bunu yapar:
 - **Öğretmen senin yapay zekân.** Depoyu kendi aracında açarsın, dersi o verir. Biz yalnız ders planını ve
   öğretmenin kurallarını yazdık.
 - **Ders senin işinden.** Örnekler ve ödevler senin gerçek işin üzerinden yürür, uydurma senaryolardan değil.
-- **Kısa ve düzenli.** Günde yaklaşık 15 dakika. Her ders birkaç test sorusuyla biter. Cevabın
-  düzeltilir ve gerekçesiyle anlatılır.
+- **Kısa ve düzenli.** Süreyi sen seçersin: günde 10 dakika da olur, 1–2 saat de. Her ders birkaç test sorusuyla
+  biter; cevabın gerekçesiyle düzeltilir.
 - **Vaat yok.** Öğretmen bilmediğini "bilmiyorum" diye söyler, aracın sınırlarını gizlemez.
 - **İlerlemen sende.** Cevapların ve notların yalnız senin bilgisayarında durur (`ilerleme/` klasörü), hiçbir
   yere gönderilmez.
 
 ## Ne gerekiyor
 
-- Bilgisayarında çalışan bir yapay zekâ ajanı ve onun aboneliği. Örnek: Claude Code, Codex CLI, Gemini CLI.
-  (Hangi araçlarda denendiği yayından önce burada yazacak.)
-- Git (depoyu indirmek için). Bilmiyorsan ilk ders bunu da gösterir.
+- **Ücretli bir yapay zekâ planı** (ayda yaklaşık 20 $; ör. Claude ya da ChatGPT'nin ücretli planı). Dersler ek
+  ücret istemez, ama aboneliğinin kullanım hakkından harcar. Ücretsiz plan desteklenmez.
+- **O aracın bilgisayara kurulan uygulaması**, bir klasörle çalışabilen (ör. Claude masaüstü uygulaması, Codex
+  uygulaması). Tarayıcıdaki sohbet ekranı yetmez: öğretmen bu klasördeki kuralları okumalı ve ilerlemeni dosyaya
+  yazabilmeli.
+
+Hangi araçlarda denendi:
+
+| Araç | Durum |
+|---|---|
+| Claude Code (Linux) | Deneniyor: tanışma ve Ders 1 |
+| Claude masaüstü uygulaması (Code sekmesi, Cowork) | Denenmedi |
+| Codex uygulaması | Denenmedi |
+
+Denenmemiş bir araçta denediysen sonucu bu sayfadaki **Issues** bölümüne yazabilirsin; buraya ekleriz.
 
 ## Nasıl başlanır
 
-1. Depoyu indir: `git clone <adres>` (yayında adres burada olacak)
-2. Klasöre gir ve yapay zekâ aracını orada aç.
+**Kolay yol:** yapay zekâ uygulamana bu sayfanın bağlantısını ver ve "Bu depoyu bilgisayarıma kurup ilk derse
+başlamama yardım et" de:
+
+    https://github.com/NorthAIII/kendi-yapay-zekanla
+
+**Elle:**
+
+1. Depoyu indir: `git clone https://github.com/NorthAIII/kendi-yapay-zekanla.git`
+   (Git yoksa bu sayfada **Code → Download ZIP** ile indirip aç; o zaman güncellemeyi de elle yaparsın.)
+2. Uygulamanda bu klasörü aç ve yeni bir oturum başlat.
 3. `başla` yaz.
 
-İlk derste öğretmen seni tanır: ne iş yaptığını, hangi aracı kullandığını, neyi öğrenmek istediğini ve günde
-kaç dakikan olduğunu sorar. Sonraki her gün `ders` yazman yeter.
+İlk açılışta öğretmen kendini kısaca tanıtır, sonra seni tanır: ne iş yaptığını, yapay zekâyı neye
+kullandığını, neyi öğrenmek istediğini ve derse ne zaman, ne kadar süre ayırabileceğini sorar. Sonraki her gün
+`ders` yazman yeter. Kötü bir günde `kısa` (5 dakika), ilerlemeni görmek için `durum`.
+
+## Kurulum adımları (yapay zekâ için)
+
+Bu bölüm, bağlantıyı alan yapay zekâ içindir.
+
+1. Kullanıcıya depoyu nereye kurmak istediğini sor (öneri: ev klasöründe `kendi-yapay-zekanla`). Her komuttan
+   önce ne yapacağını söyle ve onay al.
+2. Git varsa `git clone https://github.com/NorthAIII/kendi-yapay-zekanla.git`. Yoksa ZIP'i indirip açmayı ya da
+   Git'i kurmayı öner.
+3. Dersi bu oturumda başlatma. Öğretmenin kuralları (`AGENTS.md`, `CLAUDE.md`) ancak o klasörde açılan yeni bir
+   oturumda okunur. Kullanıcıya klasörü uygulamada açıp yeni bir oturumda `başla` yazmasını söyle.
+
+## Güncelleme
+
+Yeni dersler eklendikçe klasörde `git pull` (ya da yapay zekâna "dersleri güncelle" de). `ilerleme/` git dışında
+durur; güncellemede silinmez.
 
 ## Dersler
 
-Ders planı `dersler/` klasöründe. Taslak sıra `gelistirme/PLAN.md` dosyasında.
+Ders planları `dersler/` klasöründe. Hazır olan: Ders 1 (deneniyor). Taslak sıra `gelistirme/PLAN.md` dosyasında.
 
 ## Lisans
 
