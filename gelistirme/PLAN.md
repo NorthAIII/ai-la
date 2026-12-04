@@ -96,7 +96,7 @@ tablo, dosya) kontrolünü. İkisi çakışmasın.
 | 1 | Yapay zekâ seni neden unutuyor: oturum, bağlam, açılış dosyası | eski Ders 2 | `01-hafiza.md` (deneniyor) |
 | 2 | Nasıl çalışır, neden uydurur: akla yatkın metin, kaynak, "bilmiyorum" izni | yeni | `02-uydurma.md` (taslak) |
 | 3 | Hangi iş verilir, hangisi verilmez: kontrol edebilir miyim, yanlışın bedeli ne | yeni | `03-hangi-is.md` (taslak) |
-| 4 | Bir işi iyi tarif etmek: ne, neden, bitti ne demek, ne zaman durulur | eski Ders 5 | — |
+| 4 | Bir işi iyi tarif etmek: ne, neden, bitti ne demek, ne zaman durulur | eski Ders 5 | `04-is-tarifi.md` (taslak) |
 | 5 | Çıktıyı kontrol etmek: "bitti" dediğinde neye bakarsın | yeni | — |
 | 6 | Neyi paylaşmamalı: parola, anahtar, kişisel ve gizli iş bilgisi | yeni | — |
 | 7 | Sınırlar ve maliyet: token, kullanım hakkı, nereye gider | eski Ders 6 | — |
