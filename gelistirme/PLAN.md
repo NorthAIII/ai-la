@@ -13,7 +13,9 @@ tarih deneme bitince kesinleşir.
 ## Kararlar
 
 - **Dil (2.12):** Türkçe başlanır. Dünyada da tutması için sonra İngilizce sürüm çıkar.
-- **Depo adı (4.12):** `NorthAIII/kendi-yapay-zekanla` (eski `yapay-zeka-egitimi` adresi yeniye yönlenir).
+- **Ad (4.12):** **AI'la**, depo `NorthAIII/ai-la`. Kıvanç: "hem gazla gibi hem de AI ile öğreniyorsun sonuçta."
+  Alt başlık: "Yapay zekâyı kendi yapay zekânla, sana göre öğren." Eski adresler (`yapay-zeka-egitimi`,
+  `kendi-yapay-zekanla`) yeniye yönlenir.
 - **Herkese açık ama duyurusuz (4.12):** depo 4.12'den beri herkese açık, böylece deneyen kişi GitHub hesabı
   olmadan indirebilir. Duyuru (Facebook vb.) en az 3–5 ders hazır ve denenmiş olunca. Bundan sonra her push anında
   herkese görünür.
@@ -138,7 +140,7 @@ Ders klasöründeki öğretmen oturumunun gözlemleri. [işlendi] olanlar 4.12'd
 - [ ] Denenmemiş dersler "taslak" diye işaretli.
 - [ ] `gelistirme/arastirma/` gözden geçirildi: ücretli kurs satıcılarını adıyla anıyor; ya adlar çıkarılır ya
       klasör `kisisel/`'e taşınır.
-- [x] Depo adı son hâli: `kendi-yapay-zekanla` (4.12).
+- [x] Depo adı son hâli: `ai-la` (4.12).
 
 ## Açık sorular (Kıvanç'a)
 
@@ -146,7 +148,7 @@ Lisans yayından önce kararlaştırılır. Araştırma raporu: `gelistirme/aras
 projeleri.md` (kitle ve kurulumla ilgili önerileri 2.12 kararlarıyla eskidi; öğretme kanıtları ve lisans bölümü
 geçerli).
 
-1. ~~**Depo adı**~~: karar verildi (4.12), `kendi-yapay-zekanla`.
+1. ~~**Depo adı**~~: karar verildi (4.12), AI'la (`ai-la`).
 2. **Lisans:** konu bizim satmamız değil, başkalarının metinle ne yapabileceği. Öneri: ders metni CC BY-SA 4.0
    (herkes kopyalayıp kullanabilir; değiştirip dağıtan aynı lisansla açık paylaşmak ve kaynağı göstermek zorunda),
    kod çıkarsa MIT. Bağış her lisansla uyumlu.

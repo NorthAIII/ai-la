@@ -1,4 +1,6 @@
-# Kendi Yapay Zekânla
+# AI'la
+
+**Yapay zekâyı kendi yapay zekânla, sana göre öğren.**
 
 > **Durum:** deneme aşamasında (Aralık 2026). Ders 1 hazır ve deneniyor; sonraki dersler yazılıyor.
 
@@ -47,11 +49,11 @@ Denenmemiş bir araçta denediysen sonucu bu sayfadaki **Issues** bölümüne ya
 **Kolay yol:** yapay zekâ uygulamana bu sayfanın bağlantısını ver ve "Bu depoyu bilgisayarıma kurup ilk derse
 başlamama yardım et" de:
 
-    https://github.com/NorthAIII/kendi-yapay-zekanla
+    https://github.com/NorthAIII/ai-la
 
 **Elle:**
 
-1. Depoyu indir: `git clone https://github.com/NorthAIII/kendi-yapay-zekanla.git`
+1. Depoyu indir: `git clone https://github.com/NorthAIII/ai-la.git`
    (Git yoksa bu sayfada **Code → Download ZIP** ile indirip aç; o zaman güncellemeyi de elle yaparsın.)
 2. Uygulamanda bu klasörü aç ve yeni bir oturum başlat.
 3. `başla` yaz.
@@ -64,9 +66,9 @@ kullandığını, neyi öğrenmek istediğini ve derse ne zaman, ne kadar süre 
 
 Bu bölüm, bağlantıyı alan yapay zekâ içindir.
 
-1. Kullanıcıya depoyu nereye kurmak istediğini sor (öneri: ev klasöründe `kendi-yapay-zekanla`). Her komuttan
+1. Kullanıcıya depoyu nereye kurmak istediğini sor (öneri: ev klasöründe `ai-la`). Her komuttan
    önce ne yapacağını söyle ve onay al.
-2. Git varsa `git clone https://github.com/NorthAIII/kendi-yapay-zekanla.git`. Yoksa ZIP'i indirip açmayı ya da
+2. Git varsa `git clone https://github.com/NorthAIII/ai-la.git`. Yoksa ZIP'i indirip açmayı ya da
    Git'i kurmayı öner.
 3. Dersi bu oturumda başlatma. Öğretmenin kuralları (`AGENTS.md`, `CLAUDE.md`) ancak o klasörde açılan yeni bir
    oturumda okunur. Kullanıcıya klasörü uygulamada açıp yeni bir oturumda `başla` yazmasını söyle.
