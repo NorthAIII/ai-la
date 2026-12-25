@@ -1,6 +1,7 @@
 # Ders 3: Hangi iş verilir, hangisi verilmez?
 
-**Durum:** taslak (henüz denenmedi)
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+öğrenciyle henüz denenmedi.
 
 ## Amaç
 
@@ -53,10 +54,13 @@ Ders sonunda öğrenci:
 soruyu kendisi cevaplar (kontrol edebilir miyim, yanlışın bedeli ne) ve işi dört durumdan birine koyar. Öğretmen
 yerleştirmeyi yapmaz; yalnız "bunu nasıl kontrol edeceksin, somut olarak?" diye sorar.
 
-Sonra "kontrol edemem, bedel yüksek" durumuna düşen bir iş varsa öğrenci onu parçalara ayırır: hangi parçası
-yapay zekâya verilebilir, hangisi onda ya da işi bilen birinde kalır? Böyle bir iş yoksa en riskli olanı seçer.
+Bu adımı atlama; süre azsa iş sayısını azalt. İki soruyu ayrı mesajlarda sor.
 
-Süre varsa: "verilir" dediği bir işi ayrı bir oturumda dener ve süreyi tutar (istem + bekleme + kontrol). Derse
+Sonra "kontrol edemem, bedel yüksek" durumuna düşen bir işi parçalara ayırır (parça: işin ayrı ayrı yapılabilen
+adımları): hangi parçası yapay zekâya verilebilir, hangisi onda ya da işi bilen birinde kalır? Listesinde böyle bir iş
+yoksa öğretmen herkesin karşılaştığı bir örnek verir (vergi rakamı, ilaç, kira sözleşmesi), parçaları yine öğrenci ayırır.
+
+Son olarak "verilir" dediği küçük bir işi ayrı bir oturumda dener ve süreyi tutar (istem + bekleme + kontrol). Derse
 dönüp kendisi yapsa daha mı hızlı olurdu, onu söyler.
 
 ## Soru havuzu
@@ -65,7 +69,8 @@ dönüp kendisi yapsa daha mı hızlı olurdu, onu söyler.
 doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez. Her şıkkın altındaki not öğretmen içindir,
 öğrenciye soruyla birlikte gösterilmez; cevaptan sonra düzeltmede kullanılır.
 
-1. Bir dükkân sahibi dört işi yapay zekâya vermeyi düşünüyor. Hangisini olduğu gibi vermemeli?
+1. Bir dükkân sahibi dört işi yapay zekâya vermeyi düşünüyor. Hangisinde
+   çıkan sonuca güvenip iş yapmak en riskli?
    a) Olumsuz bir müşteri yorumuna cevap taslağı yazdırmak
       *Kontrol edilebilir, bedel düşük: okur, düzeltir, sonra gönderir.*
    b) Yeni sezon için kampanya fikirleri istemek
@@ -75,10 +80,11 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
       mantığını anlattırır, rakamı muhasebeciyle kontrol eder.*
    d) Elindeki ürün listesini düzgün bir tabloya çevirtmek
       *Biçim değiştirmek düşük riskli iş; satır sayısını ve birkaç ürünü karşılaştırarak kontrol edilir.*
-2. Patronuna gidecek aylık satış raporundaki tabloya bir toplam formülü yazdırmak istiyorsun. Birkaç satırı elle
-   hesaplayabiliyorsun; rapor önemli. Ne yaparsın?
-   a) Formülü yazdırırım, birkaç satırı elle hesaplayıp sonuçla karşılaştırırım (doğru)
-      *Kontrol edebildiğin önemli iş verilir; kontrolü atlamazsın.*
+2. Patronuna gidecek aylık satış raporundaki 20 satırlık tabloya bir toplam formülü yazdırmak istiyorsun. Rapor önemli.
+   Ne yaparsın?
+   a) Formülü yazdırırım, sonra 20 satırı hesap makinesiyle bir kez toplayıp karşılaştırırım (doğru)
+      *Kontrol edebildiğin önemli iş verilir; kontrolü atlamazsın. Başka yoldan bulunan toplam, atlanan satırı ya da
+      sayı gibi görünüp toplanmayan hücreyi de yakalar.*
    b) Vermem; önemli işler yapay zekâya bırakılmaz
       *Yanılgı: önemli iş hiç verilmez. Ölçüt önem değil, kontrol edebilmek. Kontrol edebildiğin önemli iş
       verilir.*

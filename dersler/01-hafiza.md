@@ -1,6 +1,7 @@
 # Ders 1: Yapay zekâ seni neden unutuyor?
 
-**Durum:** taslak (ilk öğrencide deneniyor: konu ve uygulama 3.12'de denendi; sorular ve ödev bekliyor)
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir öğrenciyle
+de yapıldı (3–11 Aralık).
 
 ## Amaç
 
@@ -44,7 +45,18 @@ Sonra öğrenci o klasörde **yeni** bir oturum açar: ders oturumu açık kalı
 sekmede başlar. Açık oturumu temizleyen bir komut (`/clear` gibi) önerme; o oturumdaki iş silinir. Araç bağlamı
 gösteren bir komut sunuyorsa (Claude Code'da `/context`) yeni oturumda ilk iş onu çalıştırır ve açılış dosyasının
 ne kadar yer tuttuğuna bakar. Sonra "Benim hakkımda ne biliyorsun?" gibi bir soru sorar. Gelen cevabı derse dönüp
-anlatır; dosyanın okunup okunmadığını birlikte yorumlarsınız.
+anlatır; dosyanın okunup okunmadığını birlikte yorumlarsınız. Araç öğrencinin adını ya da e-postasını söylerse, bunun
+dosyadan değil hesabından gelebileceğini açıkla.
+
+**Dosyanın adı:** not defteri dosyayı gizlice `CLAUDE.md.txt` diye kaydedebilir, bilgisayar da sondaki `.txt`'yi
+göstermeyebilir. Görünen ada güvenme: yeni oturuma "Bu klasördeki dosyaların tam adını listele" yazdır. En kolay yol,
+dosyayı baştan o klasörde açılan oturuma kaydettirmektir: öğrenci metni kendisi yazar, "bunu CLAUDE.md adıyla aynen
+kaydet" der. Dosya yine okunmadıysa doğru klasörün açıldığına bakın; olmazsa öğrenci oturuma "CLAUDE.md dosyasını oku"
+diye başlar.
+
+**Yeni başlayan öğrenci** "klasör" ve "yeni oturum" sözlerinde takılabilir. Klasörü bilgisayarında kendi açtığı bir
+yer olarak anlat (ör. Belgeler içinde "isim"), adımları tek tek ver ve her birinden sonra ne gördüğünü sor. Uygulamanın
+düğmelerini ezbere tarif etme; emin değilsen söyle.
 
 ## Soru havuzu
 
@@ -63,7 +75,7 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
       *Her oturum boş masayla başlar; kalıcı olan yalnız açılışta okunan dosyalardır.*
    d) Dünkü oturum çok uzadığı için kaydedilirken biçim kısmı kesildi
       *Yanılgı: oturum sonunda bir "kayıt" yapılır. Uzun oturumda sıkıştırma olur, ama o oturumun içinde;
-      yeni oturuma hiçbir şey taşınmaz.*
+      yeni oturuma konuşmanın kendisi taşınmaz. Hafıza özelliği varsa yalnız aracın seçtiği notlar gelir.*
 2. Şirketin 40 sayfalık el kitabının yapay zekâya her işte yardımcı olmasını istiyorsun. En iyi yol?
    a) El kitabının tamamını açılış dosyasına koymak
       *Yanılgı: ne kadar çok bilgi o kadar iyi. Açılış dosyası her oturumda masaya konur; uzun olursa yer
@@ -75,7 +87,7 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
    d) Ayrı bir dosyada tutup açılış dosyasına yalnız yerini yazmak (doğru)
       *Açılış dosyası kısa kalır, yapay zekâ gerektiğinde el kitabını açar.*
 3. Uzun bir oturumun sonunda yapay zekâ, oturumun başında koyduğun bir kurala uymamaya başladı. İş yarıda.
-   Ne yaparsın?
+   Kural bir daha düşmesin diye ne yaparsın?
    a) Kuralı açılış dosyasına yazar, işi yeni bir oturumda sürdürürsün (doğru)
       *Uzun oturumda baştaki kâğıtlar sıkıştırılır ya da düşer. Kural dosyada olunca her yeni oturumun başında
       masaya gelir.*
@@ -95,7 +107,8 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
       *Her yazışmada geçerli bir ton kuralı; açılış dosyasına uyar.*
    d) "Fiyatları her zaman KDV hariç ver, KDV'yi ayrıca yaz."
       *Kalıcı iş kuralı; açılış dosyasına uyar.*
-5. (Yazılı) Kendi işin için açılış dosyasına yazacağın üç kuralı yaz.
+5. (Yazılı) Kendi işin için açılış dosyasına yazacağın üç kuralı yaz. (Uygulamada kurallarını zaten yazdıysa: "Dosyana
+   eklemek isteyeceğin yeni bir kural yaz.")
    Öğretmen her kuralı şu üç ölçütle düzeltir ve hangisinin eksik olduğunu söyler:
    - **Tek davranış:** kural tek bir şey söylüyor.
    - **Kontrol edilebilir:** yapay zekânın uyup uymadığı çıktıya bakarak anlaşılıyor.

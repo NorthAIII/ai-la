@@ -1,6 +1,7 @@
 # Ders 2: Yapay zekâ nasıl çalışır, neden uydurur?
 
-**Durum:** taslak (henüz denenmedi)
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+öğrenciyle henüz denenmedi.
 
 ## Amaç
 
@@ -17,7 +18,9 @@ Ders sonunda öğrenci:
 
 - **Telefon klavyesinin çok büyüğü:** telefon klavyesi sıradaki kelimeyi önerir. Dil modeli bunun çok büyük ve
   çok daha iyi hâlidir: çok büyük miktarda metinden öğrendiği kalıplarla, sorunun ardından gelmesi en olası metni
-  parça parça yazar. Kütüphaneden kitabı bulup okumaz; kalıplardan yeniden yazar.
+  parça parça yazar. ("Dil modeli" ya da kısaca "model": cevabı yazan yapay zekânın kendisi. "Kalıp": hangi sözün
+  ardından genelde hangisinin geldiği. İkisini de ilk geçtiği yerde açıkla.) Kütüphaneden kitabı bulup okumaz;
+  kalıplardan yeniden yazar.
 - **"Doğru" değil, "akla yatkın":** çoğu zaman akla yatkın olan doğrudur. Ama bilgi azsa, soru çok özelse ya da
   cevap hiç yoksa, model yine akla yatkın görünen bir şey yazar: var olmayan bir karar, yanlış bir madde numarası,
   yuvarlak ama yanlış bir rakam. Ses tonu değişmez; emin görünmesi bir işaret değildir.
@@ -31,7 +34,8 @@ Ders sonunda öğrenci:
   listesi).
 - **"Emin misin?" iyi bir test değil:** model sorulunca kolayca fikir değiştirir ya da ısrar eder; ikisi de
   doğruluğu göstermez. Test, kaynağın kendisini açıp bakmaktır.
-- **Riski azaltan üç alışkanlık:**
+- **Riski azaltan üç alışkanlık** (uygulamadan sonra, sorulardan önce mutlaka anlat; örneği öğrencinin yazılı soruda
+  yazacağı işten seçme):
   1. *Kaynağı ver:* metni yapıştır ya da dosyayı göster; "yalnız buna dayan" de.
   2. *"Bilmiyorum" izni ver:* "kaynakta yoksa ya da emin değilsen söyle; tahminse tahmin olduğunu yaz."
   3. *Kontrol edilebilir çıktı iste ve kontrol et:* aynen alıntı, madde ya da sayfa numarası, bağlantı. Sonra
@@ -54,8 +58,8 @@ Ders sonunda öğrenci:
 
 Öğrenci ders oturumu açık kalırken ayrı bir oturum açar (Ders 1'deki gibi) ve kendi işinden, **cevabını kesin
 bildiği** ama az bilinen bir soru sorar: sektöründeki bir kuralın ayrıntısı, işinde sık geçen bir rakam, kendi
-şehrindeki bir kurumun bir bilgisi. Gizli iş bilgisi kullanmaz. Soruyu öğrenci seçer ve yazar; öğretmen yalnız
-uygun olup olmadığını söyler.
+şehrindeki bir kurumun bir bilgisi. Gizli iş bilgisi kullanmaz. Soruyu öğrenci seçer ve araca göndermeden önce derse
+yazar; öğretmen yalnız uygun olup olmadığını söyler (herkesin bildiği bir konuysa daha darını ister).
 
 Sonra:
 1. Gelen cevabı kendi bildiğiyle karşılaştırır: doğru, yanlış, kısmen doğru?
@@ -64,7 +68,9 @@ Sonra:
 3. Araç internette aradı mı, ekrana bakar.
 
 Derse dönüp ne gördüğünü anlatır. Cevap doğru çıktıysa ders boşa gitmez: "Doğru olduğunu nasıl anladın?" sorusu
-dersin asıl kazancıdır. Arama yapıp doğru bulduysa: arama riski azaltır, kaldırmaz.
+dersin asıl kazancıdır. Arama yapıp doğru bulduysa: arama riski azaltır, kaldırmaz. Cevap öğrencinin bildiğiyle
+çelişiyorsa hemen birini haklı çıkarma: "Hangisi doğru, nereden bakarsın?" diye sor. Araç "emin değilim" dediyse bu iyi
+bir işarettir, ama bilgi hâlâ kontrol edilmemiştir; üstelik araç her yanıldığında uyarmaz.
 
 ## Soru havuzu
 
@@ -93,7 +99,8 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
       *Yanılgı: para doğruluk satın alır. Yeni ve ücretli modellerde azalabilir, sıfır olmaz.*
    d) Uzun sohbetlerde, bağlam dolunca oluyor; kısa sohbette olmaz
       *Yanılgı: tek sebep masanın dolması. Ders 1'deki unutma ayrı bir sebep; model ilk soruda da uydurabilir.*
-3. Bugün yapay zekâya dört iş vereceksin. Hangisinde uydurma riski en yüksek?
+3. (Önce anlat: modelin bilgisi bir tarihte kesilir; verdiğin metni düzeltmek düşük risklidir.) Bugün yapay zekâya
+   dört iş vereceksin. Hangisinde uydurma riski en yüksek?
    a) Kendi yazdığın bir e-postayı daha kibar hâle getirmek
       *Düşük risk: kaynak senin metnin, sonucu okuyup kontrol edebilirsin.*
    b) Yeni ürünün için on isim önerisi almak
@@ -118,8 +125,9 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
    d) "Fesih süresi kaç gün? Yalnız sayıyı yaz, açıklama istemiyorum."
       *Yanılgı: kısa cevap daha az hata demek. Sayı tek başına kontrol edilemez; maddeyi göstermesini
       engellemiş olursun.*
-5. Yapay zekâ bir kitaptan alıntı yaptı ve sayfa numarasını yazdı. "Emin misin?" diye sordun; "Haklısınız, özür
-   dilerim, doğru sayfa 112" dedi. Bundan ne çıkar?
+5. (Yayımlanmış bir kitap olarak bırak; öğrencinin özel bir belgesine çevirme.) Yapay zekâ bir kitaptan alıntı yaptı
+   ve sayfa numarasını yazdı. "Emin misin?" diye sordun; "Haklısınız, özür dilerim, doğru sayfa 112" dedi. Bundan ne
+   çıkar?
    a) İlk cevap yanlışmış, düzeltilmiş hâli doğru
       *Yanılgı: düzeltme doğrudur. Düzeltme de aynı şekilde üretilir; 112 de uydurma olabilir.*
    b) Model sorgulanınca dürüst davranıyor; bundan sonra her cevaptan sonra "emin misin" demek yeter
@@ -131,7 +139,7 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
       *Tek güvenilir test kaynağın kendisi. "Emin misin?" yerine kaynağa bak.*
 6. (Yazılı) Kendi işinden, yapay zekâya sık sorduğun bir bilgi sorusunu düşün. O soruyu uydurma riskini
    azaltacak biçimde yeniden yaz; gerçekten kullanacağın hâliyle.
-   İyi cevap şu üç şeyden en az ikisini taşır; eksik olanı söyle, öğrenci düzeltsin:
+   İyi cevap şu üç şeyden en az ikisini taşır; eksik olanlardan birini soruyla göster, öğrenci düzeltsin:
    - **Kaynak:** dayanacağı metni ya da belgeyi veriyor ("yalnız buna dayan").
    - **"Bilmiyorum" izni:** kaynakta yoksa ya da emin değilse bunu söylemesini istiyor.
    - **Kontrol edilebilir çıktı:** aynen alıntı, madde ya da sayfa numarası, bağlantı istiyor.

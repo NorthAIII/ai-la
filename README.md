@@ -2,7 +2,8 @@
 
 **Yapay zekâyı kendi yapay zekânla, sana göre öğren.**
 
-> **Durum:** deneme aşamasında (Aralık 2026). Ders 1 hazır ve deneniyor; sonraki dersler yazılıyor.
+> **Durum:** deneme aşamasında (Aralık 2026). Sekiz ders yazıldı, hepsi taslak. Dersler yapay zekânın oynadığı
+> öğrencilerle denendi; gerçek bir öğrenciyle yalnız Ders 1 yapıldı.
 
 Kendi bilgisayarında, kendi yapay zekâ aboneliğinle ve kendi işinin üzerinden öğren. Ücretsiz ve açık.
 
@@ -23,8 +24,9 @@ yanlış gittiğini görmek. Bu depo bunu yapar:
 - **Kısa ve düzenli.** Süreyi sen seçersin: günde 10 dakika da olur, 1–2 saat de. Her ders birkaç test sorusuyla
   biter; cevabın gerekçesiyle düzeltilir.
 - **Vaat yok.** Öğretmen bilmediğini "bilmiyorum" diye söyler, aracın sınırlarını gizlemez.
-- **İlerlemen sende.** Cevapların ve notların yalnız senin bilgisayarında durur (`ilerleme/` klasörü), hiçbir
-  yere gönderilmez.
+- **İlerlemen sende.** Cevapların ve notların senin bilgisayarında durur (`ilerleme/` klasörü); GitHub'a ya da bize
+  gelmez. Ama öğretmen senin yapay zekân olduğu için okuduğu ve yazdığı her şey, her sohbetin gibi, o aracın
+  şirketine gider. Notlarına müşteri adı ya da gizli iş bilgisi yazma.
 
 ## Ne gerekiyor
 
@@ -38,7 +40,7 @@ Hangi araçlarda denendi:
 
 | Araç | Durum |
 |---|---|
-| Claude Code (Linux) | Deneniyor: tanışma ve Ders 1 |
+| Claude Code (Linux) | Tanışma ve Ders 1 gerçek öğrenciyle; sekiz ders yapay zekânın oynadığı öğrencilerle |
 | Claude masaüstü uygulaması (Code sekmesi, Cowork) | Denenmedi |
 | Codex uygulaması | Denenmedi |
 
@@ -57,6 +59,9 @@ başlamama yardım et" de:
    (Git yoksa bu sayfada **Code → Download ZIP** ile indirip aç; o zaman güncellemeyi de elle yaparsın.)
 2. Uygulamanda bu klasörü aç ve yeni bir oturum başlat.
 3. `başla` yaz.
+
+İki öneri: uygulamada yalnız bu klasörü aç (bütün Belgeler klasörünü değil) ve dosya değiştirmeden önce onay soran
+ayarda kal.
 
 İlk açılışta öğretmen kendini kısaca tanıtır, sonra seni tanır: ne iş yaptığını, yapay zekâyı neye
 kullandığını, neyi öğrenmek istediğini ve derse ne zaman, ne kadar süre ayırabileceğini sorar. Sonraki her gün
@@ -80,7 +85,18 @@ durur; güncellemede silinmez.
 
 ## Dersler
 
-Ders planları `dersler/` klasöründe: Ders 1 (deneniyor), Ders 2–4 (taslak, denenmedi). Sıra `gelistirme/PLAN.md` dosyasında.
+Hepsi taslak; her dersin durumu kendi dosyasının başında yazar.
+
+1. [Yapay zekâ seni neden unutuyor?](dersler/01-hafiza.md)
+2. [Yapay zekâ nasıl çalışır, neden uydurur?](dersler/02-uydurma.md)
+3. [Hangi iş verilir, hangisi verilmez?](dersler/03-hangi-is.md)
+4. [Bir işi iyi tarif etmek](dersler/04-is-tarifi.md)
+5. ["Bitti" dediğinde neye bakarsın?](dersler/05-kontrol.md)
+6. [Neyi paylaşmamalı?](dersler/06-paylasma.md)
+7. [Kullanım hakkın nereye gidiyor?](dersler/07-kullanim-hakki.md)
+8. [Kendi kullanımına bakmak ve öğrenmeyi sürdürmek](dersler/08-surekli-ogrenmek.md)
+
+Ders dosyalarında soruların cevapları da yazar. Öğrenciysen dosyaları açma, dersi öğretmenden al.
 
 ## Lisans
 

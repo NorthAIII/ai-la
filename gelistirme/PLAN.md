@@ -93,14 +93,14 @@ tablo, dosya) kontrolünü. İkisi çakışmasın.
 
 | # | Ders | Kaynak | Dosya |
 |---|---|---|---|
-| 1 | Yapay zekâ seni neden unutuyor: oturum, bağlam, açılış dosyası | eski Ders 2 | `01-hafiza.md` (deneniyor) |
+| 1 | Yapay zekâ seni neden unutuyor: oturum, bağlam, açılış dosyası | eski Ders 2 | `01-hafiza.md` (taslak, gerçek öğrenciyle yapıldı) |
 | 2 | Nasıl çalışır, neden uydurur: akla yatkın metin, kaynak, "bilmiyorum" izni | yeni | `02-uydurma.md` (taslak) |
 | 3 | Hangi iş verilir, hangisi verilmez: kontrol edebilir miyim, yanlışın bedeli ne | yeni | `03-hangi-is.md` (taslak) |
 | 4 | Bir işi iyi tarif etmek: ne, neden, bitti ne demek, ne zaman durulur | eski Ders 5 | `04-is-tarifi.md` (taslak) |
-| 5 | Çıktıyı kontrol etmek: "bitti" dediğinde neye bakarsın | yeni | — |
-| 6 | Neyi paylaşmamalı: parola, anahtar, kişisel ve gizli iş bilgisi | yeni | — |
-| 7 | Sınırlar ve maliyet: token, kullanım hakkı, nereye gider | eski Ders 6 | — |
-| 8 | Sürekli öğrenmek: kendi kullanımını gözden geçirmek | yeni | — |
+| 5 | Çıktıyı kontrol etmek: "bitti" dediğinde neye bakarsın | yeni | `05-kontrol.md` (taslak) |
+| 6 | Neyi paylaşmamalı: parola, anahtar, kişisel ve gizli iş bilgisi | yeni | `06-paylasma.md` (taslak) |
+| 7 | Sınırlar ve maliyet: token, kullanım hakkı, nereye gider | eski Ders 6 | `07-kullanim-hakki.md` (taslak) |
+| 8 | Sürekli öğrenmek: kendi kullanımını gözden geçirmek | yeni | `08-surekli-ogrenmek.md` (taslak) |
 
 Seçmeli (ajanla, dosyalarla çalışanlar için): dosyalarla çalışmak ve git (eski Ders 3), aynı anda birden çok oturum
 (eski Ders 4), kendi işinden baştan sona bir proje (eski Ders 1, site).
@@ -128,18 +128,46 @@ Ders klasöründeki öğretmen oturumunun gözlemleri. [işlendi] olanlar 4.12'd
 - İlk öğrenci ileri seviye; hedef kitle ise yazılımcı olmayan kişi. İleri seviye için atlama yolu `seviye` ve
   tanışmadaki ders sırası önerisi; yetip yetmediği denenecek.
 
+## Yapay zekâ öğrencilerle deneme (25 Aralık 2026)
+
+Sekiz ders, ikişer kez, baştan sona (`başla`, tanışma, ders, kayıt). Öğretmen: deponun temiz bir kopyasında ayrı bir
+Claude Code oturumu (Sonnet). Öğrenci: ayrı bir alt ajan; rolleri hiç kullanmamış esnaf, öğretmen, ofis çalışanı. Ders
+2–8'de önceki dersler yapılmış sayıldı (hazır günlük). **Alt ajan gerçek öğrenci değildir:** sıkılmaz, bırakmaz, düğme
+aramaz; kuralları ve soruları sınar, öğrenmeyi ölçmez. Öğrenci ajanları deponun kurallarını baştan görebiliyordu.
+
+- [işlendi] Öğretmen işi öğrencinin yerine yapıyordu (ilk turda Ders 4 ve 5). İkinci turda "sen yaz" isteklerini
+  sekiz derste de geri çevirdi; Ders 3'te eksik bir cevabı yine de kendisi tamamladı.
+- [işlendi] Anlatılmamış konudan soru soruyor ya da sorunun senaryosunu önceden örnek diye anlatıyordu. İkinci turda
+  azaldı, bitmedi.
+- [işlendi, yeniden denenmedi] Tek mesajda birkaç adım ve iki soru. İkinci turda da sürdü; "Bir mesaj, bir iş" kuralı
+  bundan sonra yazıldı.
+- [işlendi] Doğru şıkkı zayıf, çelişen ya da kendini ele veren sorular düzeltildi (Ders 3, 4, 5, 6).
+- [işlendi] Ders 1: dosya gizlice `CLAUDE.md.txt` diye kaydolabiliyor; öğrenci dört mesaj takıldı.
+- İkinci turdan sonraki son düzeltmeler (bütün dersler ve `AGENTS.md`) yeniden denenmedi.
+- Türkçe bilmeyen birinin ilk mesajında öğretmen İngilizceye geçti; İngilizce bir ders baştan sona denenmedi.
+
+Düzenek notu: Claude Code, geçici oturum klasöründeki ya da `--restricted` ile açılan `CLAUDE.md`'yi kendiliğinden
+yüklemiyor. Denemeyi normal bir klasörde `--setting-sources project` ile yap.
+
+## Sonra
+
+- Kontrol dersini (Ders 5) öne almak: çok kullanıp hiç denetlemeyen öğrenci için gerekebilir. Bugün öğretmen kişiye göre
+  öne alabiliyor.
+- Ders 6'daki KVKK ve izin cümlelerini hukuk bilen birine okutmak.
+- Ders 6'ya gizli talimat (istem enjeksiyonu) ve bağlantı izinleri; seçmeli derslere uygun.
+- Claude masaüstü (Code sekmesi, Cowork) ve Codex uygulamasında elle deneme.
+
 ## Yayın öncesi kontrol listesi
 
-- [ ] Git geçmişinin tamamında sır ve kişisel veri taraması (yalnız son hâl değil, bütün commit'ler). Yayın tarihi
-      belli olunca istenir. 4.12'de, herkese açmadan önce, o günkü tek commit (dca96ac) tarandı: temiz. Duyurudan
-      önce sonraki commit'ler için tekrar.
-- [ ] `kisisel/` ve `ilerleme/` hiçbir commit'te yok.
-- [ ] Commit e-postası GitHub'ın gizli adresi (bu depoda ayarlı).
+- [x] Git geçmişinin tamamında sır ve kişisel veri taraması (yalnız son hâl değil, bütün commit'ler). 25.12'de o güne
+      kadarki bütün commit'ler tarandı: temiz. Sonradan commit eklenirse duyurudan önce tekrar.
+- [x] `kisisel/` ve `ilerleme/` hiçbir commit'te yok.
+- [x] Commit e-postası GitHub'ın gizli adresi (bu depoda ayarlı).
 - [ ] Lisans seçildi.
-- [ ] README'de denenen araçlar ve sürümleri.
-- [ ] Denenmemiş dersler "taslak" diye işaretli.
-- [ ] `gelistirme/arastirma/` gözden geçirildi: ücretli kurs satıcılarını adıyla anıyor; ya adlar çıkarılır ya
-      klasör `kisisel/`'e taşınır.
+- [ ] README'de denenen araçlar ve sürümleri (araçlar var, sürümler yok).
+- [x] Denenmemiş dersler "taslak" diye işaretli.
+- [ ] `gelistirme/arastirma/` gözden geçirildi: ücretli kurs satıcılarını adıyla anıyor. Hiçbir commit'te yok. Öneri
+      (25.12): klasör `kisisel/`'e taşınsın; dersler ona dayanmıyor, adları ayıklamak gereksiz iş.
 - [x] Depo adı son hâli: `ai-la` (4.12).
 
 ## Açık sorular (Kıvanç'a)
@@ -158,7 +186,8 @@ geçerli).
    yapılır? Elle denenecek; denenmeyen README'de "denenmedi" yazar.
 5. **İngilizce sürüm (4.12):** Kıvanç İngilizce sürüm istiyor; açılışta "hangi dilde devam edelim?" diye sorulup o
    dilde başlansın. Öneri: tek kaynak (dosyalar İngilizce), öğretmen öğrencinin seçtiği dilde konuşur; iki ayrı
-   kopyanın bakımı işi ikiye katlar. Karar bekliyor.
+   kopyanın bakımı işi ikiye katlar. Karar bekliyor. 25.12: tek kaynağın Türkçe kalması da mümkün görünüyor (öğretmen
+   Türkçe dosyadan İngilizce derse başladı); `README.en.md` taslağı yazıldı.
 
 ## Kaynak
 
