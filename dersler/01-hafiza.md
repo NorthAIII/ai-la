@@ -3,6 +3,8 @@
 **Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir öğrenciyle
 de yapıldı (3–11 Aralık).
 
+**Sonunda elinde:** kendi işin için 5–10 satırlık bir açılış dosyan ve onu okuyan yeni bir oturum.
+
 ## Amaç
 
 Ders sonunda öğrenci:

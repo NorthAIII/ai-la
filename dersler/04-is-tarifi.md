@@ -1,7 +1,9 @@
 # Ders 4: Bir işi iyi tarif etmek
 
-**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı öğrencilerle birkaç tur denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
+
+**Sonunda elinde:** kendi işinden, yapay zekâya gerçekten gönderdiğin bir tarif ve her seferinde kullanacağın boş kalıbı.
 
 ## Amaç
 
@@ -63,7 +65,8 @@ eksik parçayı soruyla gösterir ("Bunun bittiğini neye bakıp anlayacaksın?"
 "bitti" ve "sınır" cümlesini öğrenci kendi sözüyle yazar.
 
 Sonra ayrı bir oturumda yeni tarifi gönderir. Sonucu önceki sonuçla (ya da beklediğiyle) karşılaştırır: ne
-değişti, hâlâ tahmin edilen bir şey kaldı mı? Kalan boşluk tarife eklenir.
+değişti, hâlâ tahmin edilen bir şey kaldı mı? Kalan boşluk tarife eklenir. Araç açıkça yazılmış bir sınıra uymadıysa
+bu tarifin eksiği değildir: sınır yazmak sonucu kontrol etmenin yerini tutmaz (Ders 5).
 
 Kalıp, öğrencinin kolayca bulacağı bir yere kaydedilir (telefon notları, masaüstünde bir not):
 - **İş:** tek cümle; kim için ve neden.

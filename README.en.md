@@ -25,7 +25,8 @@ repository does that:
 
 - **Your AI is the teacher.** You open the repository in your own tool and it gives the lesson. We only wrote the lesson
   plans and the teacher's rules.
-- **Lessons come from your work.** Examples and homework use your real tasks, not invented scenarios.
+- **Lessons come from your work.** Examples and homework use your real tasks. Only two lessons add a ready-made exercise
+  with mistakes planted in it, so that you find them yourself.
 - **Short and regular.** You choose the length: 10 minutes a day is fine, so is an hour or two. Each lesson ends with a
   few quiz questions, and every answer is corrected with the reason.
 - **No promises.** The teacher says "I don't know" when it doesn't, and doesn't hide the tool's limits.
@@ -53,24 +54,29 @@ If you try it in another tool, tell us how it went under **Issues** and we will 
 
 ## Getting started
 
-**The easy way:** give your AI app the link to this page and say "Help me install this repository on my computer and
-start the first lesson":
+1. Make a new, empty folder on your computer (for example `ai-la` inside Documents) and choose **that folder** in your AI
+   app.
+2. Paste this sentence:
 
-    https://github.com/NorthAIII/ai-la
+       Read https://raw.githubusercontent.com/NorthAIII/ai-la/main/KURULUM.md and follow its steps in order. Talk to me in English.
 
-**By hand:**
+3. Approve when it asks. The lessons are downloaded into that folder and the introduction starts in the same chat.
 
-1. Download the repository: `git clone https://github.com/NorthAIII/ai-la.git`
-   (No Git? Use **Code → Download ZIP** on this page and unpack it; you will then update by hand too.)
-2. Open the folder in your app and start a new session.
-3. Type `başla` ("start").
+After that, open the same folder each day and type `ders` ("lesson"). On a bad day type `kısa` ("short", 5 minutes); to
+see your progress type `durum` ("status").
 
-Two suggestions: open only this folder in the app (not your whole Documents folder), and stay in the mode that asks
-before changing files.
+In the introduction the teacher says briefly what it is and then gets to know you: what you do, what you use AI for, what
+you want to learn, and when and how long you can study.
 
-The first time, the teacher introduces itself and then gets to know you: what you do, what you use AI for, what you want
-to learn, and when and how long you can study. After that, type `ders` ("lesson") each day. On a bad day type `kısa`
-("short", 5 minutes); to see your progress type `durum` ("status").
+**Three things to know:**
+- The sentence above makes your AI do what a page on the internet says. Only do that for an address you trust. To see the
+  steps first, read [KURULUM.md](KURULUM.md) ("setup", in Turkish); it is shorter than a page.
+- Choose only this folder in the app, not your whole Documents folder. Stay in the mode that asks before changing files.
+- Setup has been tried only on Linux with Claude Code. If you get stuck on Windows or Mac, tell us under **Issues**.
+
+**To set it up by hand:** `git clone https://github.com/NorthAIII/ai-la.git` (no Git? use **Code → Download ZIP** on this
+page), open the folder in your app and type `başla` ("start") in a new session. If you used the ZIP, you will also update
+by hand.
 
 ## Updating
 
@@ -79,16 +85,19 @@ Git, so updating does not delete it.
 
 ## Lessons
 
-1. Why does AI forget you?
-2. How does AI work, and why does it make things up?
-3. Which tasks to hand over, and which not to
-4. Describing a task well
-5. What do you check when it says "done"?
-6. What not to share
-7. Where does your usage allowance go?
-8. Reviewing your own use, and keeping on learning
+| Lesson | What you end up with |
+|---|---|
+| 1. Why does AI forget you? | An opening file for your own work |
+| 2. How does AI work, and why does it make things up? | A question you often ask, rewritten to lower that risk |
+| 3. Which tasks to hand over, and which not to | A list of your own tasks: which to hand over, which to split |
+| 4. Describing a task well | A task description you really sent, and its blank template |
+| 5. What do you check when it says "done"? | A three-point checklist for your own work |
+| 6. What not to share | The information in your work in three groups: never, clean first, fine |
+| 7. Where does your usage allowance go? | A handover note that moves a task to a new chat |
+| 8. Reviewing your own use, and keeping on learning | The one habit you will try next week |
 
-The lesson files also contain the answers. If you are a student, don't open them; take the lesson from the teacher.
+The lesson files also contain the answers. If you are a student, don't open them; take the lesson from the teacher,
+and open the `alistirma/` ("exercise") folder only when the teacher asks you to.
 
 ## License
 

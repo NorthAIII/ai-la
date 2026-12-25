@@ -35,7 +35,7 @@ tarih deneme bitince kesinleşir.
   sorulur. Ders ek ücret istemez ama öğrencinin kendi aboneliğinden token harcar; bu açıkça söylenir.
 - **Kurulum (2.12):** depo GitHub'da, README kurulumu anlatır. Öğrenci depo bağlantısını kendi yapay zekâsına verip
   "bunu nasıl kurup kullanırım" diye sorabilmeli; depoda yapay zekânın okuyup uygulayacağı bir kurulum talimatı olur.
-  Git, güncellemeyi de kolaylaştırır (`ilerleme/` git dışında kalır).
+  Git, güncellemeyi de kolaylaştırır (`ilerleme/` git dışında kalır). 25.12: tek cümleyle kurulum, `KURULUM.md`.
 - **Ücretsiz resmî eğitimler (2.12):** öğrenci isterse öğretmen ücretsiz resmî kursları ve ücretsiz sertifikaları
   önerir (Anthropic, Google, BTK Akademi gibi). Liste, ücretsiz ve sertifikalı olduğu doğrulanarak yazılır.
 - **Kâr amacı yok (2.12):** isteğe bağlı bir bağış bağlantısı sonra düşünülür.
@@ -130,32 +130,49 @@ Ders klasöründeki öğretmen oturumunun gözlemleri. [işlendi] olanlar 4.12'd
 
 ## Yapay zekâ öğrencilerle deneme (25 Aralık 2026)
 
-Sekiz ders, ikişer kez, baştan sona (`başla`, tanışma, ders, kayıt). Öğretmen: deponun temiz bir kopyasında ayrı bir
-Claude Code oturumu (Sonnet). Öğrenci: ayrı bir alt ajan; rolleri hiç kullanmamış esnaf, öğretmen, ofis çalışanı. Ders
-2–8'de önceki dersler yapılmış sayıldı (hazır günlük). **Alt ajan gerçek öğrenci değildir:** sıkılmaz, bırakmaz, düğme
-aramaz; kuralları ve soruları sınar, öğrenmeyi ölçmez. Öğrenci ajanları deponun kurallarını baştan görebiliyordu.
+Öğretmen: deponun temiz bir kopyasında ayrı bir Claude Code oturumu (Sonnet). Öğrenci: rol yapan ayrı bir yapay zekâ
+(hiç kullanmamış esnaf, öğretmen, ofis çalışanı). Ders 2–8'de önceki dersler yapılmış sayıldı (hazır günlük). **Bu
+gerçek öğrenci değildir:** sıkılmaz, bırakmaz, düğme aramaz; kuralları ve soruları sınar, öğrenmeyi ölçmez.
 
-- [işlendi] Öğretmen işi öğrencinin yerine yapıyordu (ilk turda Ders 4 ve 5). İkinci turda "sen yaz" isteklerini
-  sekiz derste de geri çevirdi; Ders 3'te eksik bir cevabı yine de kendisi tamamladı.
-- [işlendi] Anlatılmamış konudan soru soruyor ya da sorunun senaryosunu önceden örnek diye anlatıyordu. İkinci turda
-  azaldı, bitmedi.
-- [işlendi, yeniden denenmedi] Tek mesajda birkaç adım ve iki soru. İkinci turda da sürdü; "Bir mesaj, bir iş" kuralı
-  bundan sonra yazıldı.
-- [işlendi] Doğru şıkkı zayıf, çelişen ya da kendini ele veren sorular düzeltildi (Ders 3, 4, 5, 6).
+| Tur | Ne denendi | Sonuç |
+|---|---|---|
+| 1 ve 2 | Sekiz ders, ikişer kişi, tanışmadan kayda | Öğretmen işi öğrencinin yerine yapıyordu, bazı sorular kendini ele veriyordu; düzeltildi |
+| 3 | "Bir mesaj, bir iş" kuralı, Ders 4 ve 5 | Kural fazla sıkıydı; ilk gerçek öğrencinin notuna göre sadeleşti |
+| 4 | Sade kural, Ders 4 ve 5, ikişer kişi | 64 öğretmen mesajının 63'ü uydu (puanlayan da yapay zekâ; konuşmalar ayrıca okundu) |
+| 5 | Hazır alıştırmalar, Ders 5 ve 6 | 91 mesajın 89'u uydu. Ders 6'da öğretmen önce sorunları kendisi sayıyordu; soruyla buldurması yazıldı ve sonraki denemede tuttu |
+
+- [işlendi] Öğretmen "sen yazıversene"ye uyuyordu. Kural: önce ipucu; acelesi olana hazırını yazma, dersi orada bırak.
+- [işlendi] Yanlış cevabı düzeltirken yeni soru soruyordu; öğrenci itiraz edince soru baştan yazılıyordu.
+- [işlendi] "Takvimden kontrol ettim" dedi, araç kaydında kontrol yoktu. Kural: yapmadığın kontrolü yaptım deme.
+- [işlendi] Tekrar sorusu, "çok emin" olup yanlış yapılan konudan seçilmiyordu; sıra açık yazıldı.
 - [işlendi] Ders 1: dosya gizlice `CLAUDE.md.txt` diye kaydolabiliyor; öğrenci dört mesaj takıldı.
-- İkinci turdan sonraki son düzeltmeler (bütün dersler ve `AGENTS.md`) yeniden denenmedi.
 - Türkçe bilmeyen birinin ilk mesajında öğretmen İngilizceye geçti; İngilizce bir ders baştan sona denenmedi.
+- Son düzeltmelerden sonra yeniden denenmeyen dersler: 1, 2, 3, 7, 8.
 
 Düzenek notu: Claude Code, geçici oturum klasöründeki ya da `--restricted` ile açılan `CLAUDE.md`'yi kendiliğinden
 yüklemiyor. Denemeyi normal bir klasörde `--setting-sources project` ile yap.
 
+## Benzer projelerden alınan üç fikir (25 Aralık 2026)
+
+Fikirler alındı, metin kopyalanmadı (kaynakların çoğu ticari kullanımı ya da değiştirmeyi yasaklıyor).
+
+1. **Hatayı öğrenciye buldurmak:** `alistirma/`. Ders 5'te içinde üç hata olan bir tablo, Ders 6'da kötü temizlenmiş bir
+   mesaj. Öğrencinin kendi kısa listesinde hata çıkmayabiliyor; o zaman hata bulmayı hiç yaşamıyor.
+2. **Tek cümleyle kurulum:** `KURULUM.md`. Boş klasör seçilir, tek cümle yapıştırılır, tanışma aynı sohbette başlar.
+   Linux'ta Claude Code ile denendi: Git'li, Git'siz (ZIP), gizli klasörlü ve dolu klasör. Asıl adresle uçtan uca deneme
+   ancak yayından sonra yapılabilir, çünkü dosya henüz GitHub'da değil.
+3. **"Sonunda elinde":** her dersin başında tek somut ürün. Öğretmen onu öğrencinin sözleriyle
+   `ilerleme/elimdekiler.md`'de biriktirir.
+
 ## Sonra
 
+- **Yayından hemen sonra:** README'deki kurulum cümlesini gerçek adresle bir kez denemek; Windows ve Mac'te denemek.
 - Kontrol dersini (Ders 5) öne almak: çok kullanıp hiç denetlemeyen öğrenci için gerekebilir. Bugün öğretmen kişiye göre
   öne alabiliyor.
 - Ders 6'daki KVKK ve izin cümlelerini hukuk bilen birine okutmak.
 - Ders 6'ya gizli talimat (istem enjeksiyonu) ve bağlantı izinleri; seçmeli derslere uygun.
 - Claude masaüstü (Code sekmesi, Cowork) ve Codex uygulamasında elle deneme.
+- Araç izin veriyorsa şıkları tıklanır göstermek; ileride ChatGPT ya da Claude eklentisi olarak dağıtım.
 
 ## Yayın öncesi kontrol listesi
 

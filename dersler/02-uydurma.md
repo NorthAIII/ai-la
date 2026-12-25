@@ -3,6 +3,8 @@
 **Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
 
+**Sonunda elinde:** sık sorduğun bir sorunun, uydurma riskini azaltan yeni hâli.
+
 ## Amaç
 
 Ders sonunda öğrenci:

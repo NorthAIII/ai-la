@@ -3,6 +3,8 @@
 **Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
 
+**Sonunda elinde:** kendi işlerinden 3–4'ünün listesi: hangisini verirsin, hangisini bölersin, neyi sen kontrol edersin.
+
 ## Amaç
 
 Ders sonunda öğrenci:
@@ -57,8 +59,9 @@ yerleştirmeyi yapmaz; yalnız "bunu nasıl kontrol edeceksin, somut olarak?" di
 Bu adımı atlama; süre azsa iş sayısını azalt. İki soruyu ayrı mesajlarda sor.
 
 Sonra "kontrol edemem, bedel yüksek" durumuna düşen bir işi parçalara ayırır (parça: işin ayrı ayrı yapılabilen
-adımları): hangi parçası yapay zekâya verilebilir, hangisi onda ya da işi bilen birinde kalır? Listesinde böyle bir iş
-yoksa öğretmen herkesin karşılaştığı bir örnek verir (vergi rakamı, ilaç, kira sözleşmesi), parçaları yine öğrenci ayırır.
+adımları): hangi parçası yapay zekâya verilebilir, hangisi onda ya da işi bilen birinde kalır? Listesinde böyle bir
+iş yoksa öğretmen herkesin karşılaştığı bir örnek verir (vergi rakamı, ilaç, kira sözleşmesi), parçaları yine öğrenci
+ayırır.
 
 Son olarak "verilir" dediği küçük bir işi ayrı bir oturumda dener ve süreyi tutar (istem + bekleme + kontrol). Derse
 dönüp kendisi yapsa daha mı hızlı olurdu, onu söyler.

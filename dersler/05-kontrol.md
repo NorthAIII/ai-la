@@ -1,7 +1,9 @@
 # Ders 5: "Bitti" dediğinde neye bakarsın?
 
-**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı öğrencilerle birkaç tur denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
+
+**Sonunda elinde:** kendi işin için en çok üç maddelik bir kontrol listesi.
 
 ## Amaç
 
@@ -13,6 +15,8 @@ Ders sonunda öğrenci:
 
 ## Anlatım notları (öğretmen için)
 
+- **Sıra:** bu derste önce hazır alıştırma (Uygulama'nın ilk bölümü), sonra anlatım. Öğrenci hatayı önce kendisi arar;
+  üç bakışı ondan sonra, o hatalar üzerinden anlat. Alıştırmadan önce "satırları say" gibi bir yol gösterme.
 - **Ders 2'den farkı:** Ders 2 tek bir *bilginin* doğru olup olmadığıydı (rakam, tarih, kaynak). Bu ders yapay
   zekânın *yaptığı işin* kontrolü: metin, tablo, dosya. Ders 2'yi baştan anlatma.
 - **"Bitti" bir sözdür:** yapay zekâ işin bir parçasını atlayıp yine "tamamladım" yazabilir. Kötü niyet yok; "bitti"
@@ -49,10 +53,25 @@ Ders sonunda öğrenci:
 
 ## Uygulama
 
-Öğrenci kendi işinden, **doğrusunu kendisinin bildiği** küçük bir malzeme seçer: 10–15 satırlık bir liste, kısa bir
-not, bir fiyat listesi. Gerçek kişi adı, telefon ve gizli rakam kullanmaz; gerekirse adları değiştirir. Hazır bir
-şeyi yoksa iki dakikada kendisi uydurur (ör. on ürün, adet ve fiyat). Listeyi öğretmen yazmaz; en çok ilk satırı birlikte
-başlatırsınız, çünkü doğrusunu öğrencinin bilmesi gerekir.
+**Önce hazır alıştırma.** Ders klasöründeki `alistirma/` içinde iki kurgu dosya var: `05-kaynak.txt` (verilen istek
+ve alışveriş notu) ve `05-tablo.txt` (yapay zekânın verdiği tablo). Öğrenciden ikisini kendisinin açıp yan yana
+koymasını iste; sohbete yalnız "açamadım" derse, aynen yaz. Tek soru sor: "Bu tabloyla alışverişe çıkar mıydın?"
+"Çıkardım" derse hata olduğunu söyleme, "Tablonun doğru olduğunu nereden biliyorsun?" diye sor. Yine bulamazsa ilk
+ipucu "notla yan yana koy", ikincisi "kalemleri say". Bir hata bulunca "Başka var mı?" diye sor; kalanı birlikte
+bulun ve her hatayı bulan bakışı adıyla söyle.
+
+Hatalar (öğretmen için, önceden söyleme):
+- *İstediğim bu mu?* İstekte "kendinden bir şey ekleme" yazıyor, tablonun altında bir öneri var.
+- *Kaynakla tutuyor mu?* Notta 12 kalem var, tabloda 11: peçete atlanmış. Peynirin kilosu 260, tabloda 206.
+- *"Kontrol ettim" sözü:* 12 kalemi aktardığını ve toplamı kontrol ettiğini yazıyor. Toplam (7.679) tablonun kendi
+  satırlarıyla tutar, bu yüzden yalnız toplamaya bakan "doğru" der. Nota göre doğrusu 8.063.
+
+**Sonra kendi işi.** 15 dakikalık derste bu kısım ödevdir; süre uzunsa derste yapılır. Öğrenci kendi işinden,
+**doğrusunu kendisinin bildiği** küçük bir malzeme seçer: 10–15 satırlık bir liste, kısa bir not, bir fiyat listesi.
+Gerçek kişi adı, telefon ve gizli rakam kullanmaz; gerekirse adları değiştirir. Hazır bir şeyi yoksa iki dakikada
+kendisi uydurur (ör. on ürün, adet ve fiyat). Listeyi öğretmen yazmaz; en çok ilk satırı birlikte başlatırsınız,
+çünkü doğrusunu öğrencinin bilmesi gerekir. Sıfırdan yazdırılan bir mesaj seçme: sayılacak ve yan yana konacak bir
+kaynağı olmaz.
 
 1. Ayrı bir oturumda bunu tabloya çevirtir (rakam varsa toplam da ister) ya da özetletir. Tarife bir "bitti"
    cümlesi koyar.
@@ -73,17 +92,16 @@ hata çıkmaması olağandır; hata uzun ve karışık malzemede artar.
 doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez. Her şıkkın altındaki not öğretmen içindir,
 öğrenciye soruyla birlikte gösterilmez; cevaptan sonra düzeltmede kullanılır.
 
-1. Yapay zekâya kendi kullanacağın 60 satırlık bir adres listesini tabloya çevirttin. "Bitti, bütün satırları kontrol
-   ettim, hepsi
-   doğru" yazdı. İlk olarak ne yaparsın?
-   a) Kontrol ettiğini söylediğine göre tabloyu kullanmaya başlarım
+1. Evdeki 60 kitabın listesini yapay zekâya yazar adına göre sıralattın. "Bitti, hiçbirini atlamadım, hepsini kontrol
+   ettim" yazdı. İlk olarak ne yaparsın?
+   a) Kontrol ettiğini söylediğine göre listeyi kullanmaya başlarım
       *Yanılgı: kontrol ettim sözü kanıt. O da üretilen bir cümle; kontrolün yapıldığını göstermez.*
    b) "Bir daha kontrol et" derim; ikinci kez de doğru derse kullanırım
       *Yanılgı: iki kez söylenen doğrudur. Aynı iddia tekrarlanır; kaynağa yine kimse bakmamış olur.*
-   c) Tablodaki satırları sayar, sonra birkaçını listenin aslıyla karşılaştırırım (doğru)
-      *Sayım, atlanan satırı en hızlı gösteren kontroldür; karşılaştırma da rakam ve adları. Liste müşteriye gitseydi
-      hepsine bakardın (4. soru).*
-   d) Tablonun düzenine bakarım; sütunlar kaymamışsa içerik de sağlamdır
+   c) Kitapları sayar, sonra birkaçını listenin aslında ararım (doğru)
+      *Sayım, atlanan satırı en hızlı gösteren kontroldür; karşılaştırma da rakam ve adları. Liste bir
+      müşteriye gitseydi hepsine bakardın (4. soru).*
+   d) Sıralamaya bakarım; harf sırası doğruysa içerik de sağlamdır
       *Yanılgı: düzgün görünen doğrudur. Hata çoğu zaman biçimde değil içeriktedir.*
 2. Yapay zekâ dört sayfalık bir toplantı notunu bir sayfaya indirdi. Özet akıcı. Üç bakıştan "kaynakla tutuyor mu"
    için en işe yarar kontrol hangisi?

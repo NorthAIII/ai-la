@@ -1,7 +1,9 @@
 # Ders 6: Neyi paylaşmamalı?
 
-**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı öğrencilerle birkaç tur denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
+
+**Sonunda elinde:** işindeki bilgilerin üç gruba ayrılmış listesi: hiç verilmez, önce temizlenir, rahatça verilir.
 
 ## Amaç
 
@@ -16,6 +18,7 @@ Ders sonunda öğrenci:
 - **Önce güvenlik:** bu derste öğrenciden gizli bir metni sana göstermesini **isteme**. Bilginin türünü sor ("içinde
   ad var mı?"), kendisini değil. Yapıştırırsa tekrar etme, dosyaya yazma, uyar;
   oradaki bir ayrıntıyı (ör. çocuğun kız olduğunu) sonraki cümlelerinde de kullanma, ipucunda ya da başlıkta ima etme.
+  (`alistirma/` içindeki metin kurgudur; onu açıkça konuşabilirsiniz.)
 - **Uygulama bilgisayarında, model değil:** masaüstü uygulaması kendi bilgisayarında çalışır, ama cevabı üreten model
   şirketin sunucusundadır (sunucu: şirketin internetteki kendi bilgisayarları). Yazdığın mesaj, eklediğin dosya ve
   yapay zekânın klasörde açıp okuduğu dosyalar oraya gider. Bu ders klasöründeki `ilerleme/` de öyle: GitHub'a
@@ -63,10 +66,20 @@ Ders sonunda öğrenci:
 1. **Grupla:** öğrenci işinde eline geçen 5–6 bilgi türünü yazar (türünü, içeriğini değil: "müşteri telefonları",
    "ürün fiyatları"). Her birini üç gruptan birine kendisi koyar. Öğretmen yerleştirmez; "bu panoya asılsa kimin canı
    yanar?" diye sorar.
-2. **Temizle:** işinden gerçek bir mesajı ya da notu kendi not defterinde açar ve elle temizler. Aslını derse
-   yapıştırmaz; yalnız temizlenmiş hâlini gösterir. Öğretmen iki şeye bakar: birini ele veren bir ayrıntı kalmış mı,
-   işin yapılması için gereken bilgi duruyor mu? Sonra öğrenci temiz hâlini **kendi aracına** gönderir (cevabı öğretmen
-   yazmaz) ve anlatır: cevap işine yaradı mı, çıkardığı bilgi eksikliğini hissettirdi mi?
+2. **Temizle (hazır alıştırma):** ders klasöründeki `alistirma/` içinde iki kurgu dosya var: `06-mesaj.txt` (bir
+   dükkâna gelen mesaj ve yapılacak iş) ve `06-temiz.txt` (bir arkadaşının "temizledim" dediği hâli). Öğrenci ikisini
+   açar; sohbete yalnız "açamadım" derse, aynen yaz. Önce sor: "Arkadaşının hâlini gönderir miydin?" "Gönderirdim"
+   derse sorunları sen sayma, sırayla iki soru sor: "Bunu okuyan bir komşu, kim olduğunu anlar mı?" Cevaptan sonra:
+   "Yapay zekâ bu metinle ne yazacağını bilir mi?" Sonra öğrenci kendi temiz hâlini yazar. İki şeye bak: birini ele
+   veren bir ayrıntı kalmış mı, işin yapılması için gereken bilgi duruyor mu? Sonra bunu **kendi aracına** gönderir
+   (cevabı öğretmen yazmaz) ve gelen cevabın işe yarayıp yaramadığını anlatır.
+
+   Arkadaşın hataları (öğretmen için, önceden söyleme): ad yerine baş harf koymuş, ama "eczanenin üstünde oturan lise
+   müdürünün eşi" kişiyi yine belli ediyor. Üstelik iş için gerekeni silmiş: masanın derdi, tamirin tutmadığı, dükkânın
+   değiştirme kuralı ve gün sorulacağı. Ham mesajdaki şifre "hiç verilmez" grubundandır.
+
+   Süre uzunsa aynısını kendi işinden bir mesajla kendi not defterinde yapar; aslını derse yapıştırmaz, yalnız temiz
+   hâlini gösterir.
 3. **Ayarı bul:** kullandığı aracın ayarlarında gizlilik ya da veri bölümünü açar ve sohbetlerin model eğitiminde
    kullanılmasıyla ilgili seçeneği bulur. Açık mı, kapalı mı söyler; değiştirmek onun kararıdır. Menü adları değişir;
    bulamazsa öğretmen yerini uydurmaz, aracın yardım sayfasında "privacy" ya da "gizlilik" diye aratır. "Zaten kapattım"
@@ -98,13 +111,13 @@ doğru cevabı ve yanlış şıkların temsil ettiği yanılgıyı değiştirmez
       *Yanılgı: ya hep ya hiç. Eğitimde kullanılmaması bir kazançtır; yalnız her şeyi çözmez.*
    d) Ayar iyi, ama liste yine şirkete gider; önce kişisel bilgileri çıkar (doğru)
       *Gitmesi ile eğitimde kullanılması ayrı iki şey. Bilgi başkasına ait; yalnız adı silmek de yetmeyebilir.*
-3. (Anlatımda müşteri e-postası örneği verdiysen bunu sorma.) Bir müşterinin uzun şikâyet mesajına cevap
-   yazdıracaksın. Mesajda adı, telefonu, adresi ve ne aldığı yazıyor. En iyi yol?
-   a) Olayı adı ve iletişim bilgisi olmadan, kendi cümlelerimle yazarım (doğru)
-      *Cevap için olay gerekir, kim olduğu gerekmez. Gelen cevaba müşterinin adını sonra kendin eklersin.*
-   b) Mesajı olduğu gibi yapıştırır, sonuna "bu bilgileri kimseyle paylaşma" yazarım
+3. Apartman yöneticisisin. Bir komşunun gürültü şikâyetine cevap yazdıracaksın. Mektubunda adı, daire numarası, telefonu
+   ve bir hastalığı yazıyor. En iyi yol?
+   a) Şikâyeti, kimin yazdığı anlaşılmadan kendi cümlelerimle anlatırım (doğru)
+      *Cevap için olay gerekir, kim olduğu gerekmez. Gelen cevaba komşunun adını sonra kendin eklersin.*
+   b) Mektubu olduğu gibi yapıştırır, sonuna "bu bilgileri kimseyle paylaşma" yazarım
       *Yanılgı: yapay zekâya tembih gizlilik sağlar. Metin çoktan gitti; tembih bunu değiştirmez.*
-   c) Mesajı yapıştırır, önce adları silmesini, sonra cevap yazmasını isterim
+   c) Mektubu yapıştırır, önce adları silmesini, sonra cevap yazmasını isterim
       *Yanılgı: temizliği yapay zekâ yapabilir. Temizlemesi için metni önce göndermen gerekir.*
    d) Kişisel bilgi olduğu için bu işte yapay zekâ kullanmam
       *Yanılgı: ya hep ya hiç. Bilgi temizlenince iş rahatça verilir.*

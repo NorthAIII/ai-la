@@ -20,7 +20,8 @@ yanlış gittiğini görmek. Bu depo bunu yapar:
 
 - **Öğretmen senin yapay zekân.** Depoyu kendi aracında açarsın, dersi o verir. Biz yalnız ders planını ve
   öğretmenin kurallarını yazdık.
-- **Ders senin işinden.** Örnekler ve ödevler senin gerçek işin üzerinden yürür, uydurma senaryolardan değil.
+- **Ders senin işinden.** Örnekler ve ödevler senin gerçek işin üzerinden yürür. Yalnız iki derste, hatayı kendin
+  bulasın diye içine bilerek hata konmuş hazır bir alıştırma var.
 - **Kısa ve düzenli.** Süreyi sen seçersin: günde 10 dakika da olur, 1–2 saat de. Her ders birkaç test sorusuyla
   biter; cevabın gerekçesiyle düzeltilir.
 - **Vaat yok.** Öğretmen bilmediğini "bilmiyorum" diye söyler, aracın sınırlarını gizlemez.
@@ -48,35 +49,26 @@ Denenmemiş bir araçta denediysen sonucu bu sayfadaki **Issues** bölümüne ya
 
 ## Nasıl başlanır
 
-**Kolay yol:** yapay zekâ uygulamana bu sayfanın bağlantısını ver ve "Bu depoyu bilgisayarıma kurup ilk derse
-başlamama yardım et" de:
+1. Bilgisayarında yeni, boş bir klasör aç (ör. Belgeler içinde `ai-la`) ve yapay zekâ uygulamanda **bu klasörü** seç.
+2. Şu cümleyi yapıştır:
 
-    https://github.com/NorthAIII/ai-la
+       https://raw.githubusercontent.com/NorthAIII/ai-la/main/KURULUM.md adresindeki adımları oku ve sırayla uygula.
 
-**Elle:**
+3. Sorduğunda onay ver. Dersler o klasöre iner, tanışma aynı sohbette başlar.
 
-1. Depoyu indir: `git clone https://github.com/NorthAIII/ai-la.git`
-   (Git yoksa bu sayfada **Code → Download ZIP** ile indirip aç; o zaman güncellemeyi de elle yaparsın.)
-2. Uygulamanda bu klasörü aç ve yeni bir oturum başlat.
-3. `başla` yaz.
+Sonraki her gün aynı klasörü açıp `ders` yazman yeter. Kötü bir günde `kısa` (5 dakika), ilerlemeni görmek için `durum`.
 
-İki öneri: uygulamada yalnız bu klasörü aç (bütün Belgeler klasörünü değil) ve dosya değiştirmeden önce onay soran
-ayarda kal.
+Tanışmada öğretmen kendini kısaca tanıtır, sonra seni tanır: ne iş yaptığını, yapay zekâyı neye kullandığını, neyi
+öğrenmek istediğini ve derse ne zaman, ne kadar süre ayırabileceğini sorar.
 
-İlk açılışta öğretmen kendini kısaca tanıtır, sonra seni tanır: ne iş yaptığını, yapay zekâyı neye
-kullandığını, neyi öğrenmek istediğini ve derse ne zaman, ne kadar süre ayırabileceğini sorar. Sonraki her gün
-`ders` yazman yeter. Kötü bir günde `kısa` (5 dakika), ilerlemeni görmek için `durum`.
+**Bilmen gereken üç şey:**
+- Yukarıdaki cümle, yapay zekâna internetteki bir sayfanın dediklerini yaptırır. Bunu yalnız güvendiğin bir adres için
+  yap. Ne yapacağını önce görmek istersen [KURULUM.md](KURULUM.md) dosyasını oku, bir sayfadan kısa.
+- Uygulamada yalnız bu klasörü seç, bütün Belgeler klasörünü değil. Dosya değiştirmeden önce onay soran ayarda kal.
+- Kurulum yalnız Linux'ta, Claude Code ile denendi. Windows ve Mac'te takılırsan **Issues** bölümüne yaz.
 
-## Kurulum adımları (yapay zekâ için)
-
-Bu bölüm, bağlantıyı alan yapay zekâ içindir.
-
-1. Kullanıcıya depoyu nereye kurmak istediğini sor (öneri: ev klasöründe `ai-la`). Her komuttan
-   önce ne yapacağını söyle ve onay al.
-2. Git varsa `git clone https://github.com/NorthAIII/ai-la.git`. Yoksa ZIP'i indirip açmayı ya da
-   Git'i kurmayı öner.
-3. Dersi bu oturumda başlatma. Öğretmenin kuralları (`AGENTS.md`, `CLAUDE.md`) ancak o klasörde açılan yeni bir
-   oturumda okunur. Kullanıcıya klasörü uygulamada açıp yeni bir oturumda `başla` yazmasını söyle.
+**Elle kurmak istersen:** `git clone https://github.com/NorthAIII/ai-la.git` (Git yoksa bu sayfada **Code → Download
+ZIP**), klasörü uygulamada aç, yeni bir oturumda `başla` yaz. ZIP ile kurduysan güncellemeyi de elle yaparsın.
 
 ## Güncelleme
 
@@ -87,16 +79,19 @@ durur; güncellemede silinmez.
 
 Hepsi taslak; her dersin durumu kendi dosyasının başında yazar.
 
-1. [Yapay zekâ seni neden unutuyor?](dersler/01-hafiza.md)
-2. [Yapay zekâ nasıl çalışır, neden uydurur?](dersler/02-uydurma.md)
-3. [Hangi iş verilir, hangisi verilmez?](dersler/03-hangi-is.md)
-4. [Bir işi iyi tarif etmek](dersler/04-is-tarifi.md)
-5. ["Bitti" dediğinde neye bakarsın?](dersler/05-kontrol.md)
-6. [Neyi paylaşmamalı?](dersler/06-paylasma.md)
-7. [Kullanım hakkın nereye gidiyor?](dersler/07-kullanim-hakki.md)
-8. [Kendi kullanımına bakmak ve öğrenmeyi sürdürmek](dersler/08-surekli-ogrenmek.md)
+| Ders | Sonunda elinde |
+|---|---|
+| 1. [Yapay zekâ seni neden unutuyor?](dersler/01-hafiza.md) | Kendi işin için bir açılış dosyası |
+| 2. [Yapay zekâ nasıl çalışır, neden uydurur?](dersler/02-uydurma.md) | Sık sorduğun bir sorunun, uydurma riskini azaltan hâli |
+| 3. [Hangi iş verilir, hangisi verilmez?](dersler/03-hangi-is.md) | Kendi işlerinin listesi: hangisi verilir, hangisi bölünür |
+| 4. [Bir işi iyi tarif etmek](dersler/04-is-tarifi.md) | Gerçekten gönderdiğin bir tarif ve boş kalıbı |
+| 5. ["Bitti" dediğinde neye bakarsın?](dersler/05-kontrol.md) | Kendi işin için üç maddelik bir kontrol listesi |
+| 6. [Neyi paylaşmamalı?](dersler/06-paylasma.md) | İşindeki bilgiler üç grupta: verilmez, temizlenir, verilir |
+| 7. [Kullanım hakkın nereye gidiyor?](dersler/07-kullanim-hakki.md) | Bir işi yeni sohbete taşıyan devir notu |
+| 8. [Kendi kullanımına bakmak ve öğrenmeyi sürdürmek](dersler/08-surekli-ogrenmek.md) | Gelecek hafta deneyeceğin tek alışkanlık |
 
-Ders dosyalarında soruların cevapları da yazar. Öğrenciysen dosyaları açma, dersi öğretmenden al.
+Ders dosyalarında soruların cevapları da yazar. Öğrenciysen dosyaları açma, dersi öğretmenden al; `alistirma/`
+klasörünü de öğretmen söyleyince aç.
 
 ## Lisans
 

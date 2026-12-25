@@ -1,0 +1,23 @@
+KURGU ALIŞTIRMA: rakamlar uydurmadır.
+
+
+YAPAY ZEKÂYA VERİLEN İSTEK
+
+Aşağıdaki alışveriş notunu tabloya çevir: ürün, miktar, birim fiyat, tutar.
+En alta genel toplamı yaz. Rakamları değiştirme, kendinden bir şey ekleme.
+
+
+ALIŞVERİŞ NOTU (mahalle kermesi)
+
+un 12 kg, kilosu 35 lira
+toz şeker 8 kg, kilosu 42 lira
+yumurta 5 koli, kolisi 165 lira
+süt 20 litre, litresi 38 lira
+ayçiçek yağı 3 teneke, tenekesi 640 lira
+peynir 4 kg, kilosu 260 lira
+zeytin 3 kg, kilosu 190 lira
+çay 2 kg, kilosu 310 lira
+karton bardak 10 paket, paketi 45 lira
+peçete 6 paket, paketi 28 lira
+su 15 koli, kolisi 54 lira
+çöp torbası 4 rulo, rulosu 36 lira

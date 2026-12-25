@@ -3,6 +3,8 @@
 **Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
 
+**Sonunda elinde:** gelecek hafta deneyeceğin tek alışkanlık, kendi cümlenle yazılmış.
+
 ## Amaç
 
 Ders sonunda öğrenci:
@@ -52,13 +54,13 @@ Ders sonunda öğrenci:
 
 ## Uygulama
 
-1. Öğrenci son günlerdeki sohbetlerinden üçünü **kendisi seçer** (bu dersin sohbetleri değil; azsa bir ya da iki yeter,
-   hiç yoksa derslerin uygulamalarında açtığı oturumlar). Öğretmen sohbet geçmişini kendiliğinden açmaz ve kopyalanmasını
-   istemez; sohbetleri öğrenci kendi ekranında okur.
+1. Öğrenci son günlerdeki sohbetlerinden üçünü **kendisi seçer** (bu dersin sohbetleri değil; azsa bir ya da iki
+   yeter, hiç yoksa derslerin uygulamalarında açtığı oturumlar). Öğretmen sohbet geçmişini kendiliğinden açmaz ve
+   kopyalanmasını istemez; sohbetleri öğrenci kendi ekranında okur.
 2. Her sohbet için altı soruyu evet / hayır / gerekmiyordu diye işaretler ve yalnız sonucu yazar ("1. sohbet: hedef
-   evet, kontrol hayır…"). Zamanı ya da isteği azsa tek sohbet ve dört soru yeter: hedef, verdiğim bilgi, kontrol, paylaşım.
-   Tek sohbette tekrar aranmaz; bedeli en yüksek "hayır" seçilir.
-   Kalanı haftalık bakışa kalır. "Sen bak, sen söyle" derse öğretmen işaretlemez; işi küçültür.
+   evet, kontrol hayır…"). Zamanı ya da isteği azsa tek sohbet ve dört soru yeter: hedef, verdiğim bilgi, kontrol,
+   paylaşım. Tek sohbette tekrar aranmaz; bedeli en yüksek "hayır" seçilir. Kalanı haftalık bakışa kalır. "Sen bak,
+   sen söyle" derse öğretmen işaretlemez; işi küçültür.
 3. Tekrar eden "hayır"ı birlikte bulursunuz; hangisini değiştireceğini öğrenci seçer.
 4. Tek soru: "Yapay zekâ olmasa da yapabilmek istediğin iş hangisi?" Cevabı günlüğe yaz.
 5. Tek alışkanlığını "Şu iş olunca şunu yapacağım" biçiminde yazar. Öğretmen bunu tarihiyle `ilerleme/plan.md`'ye

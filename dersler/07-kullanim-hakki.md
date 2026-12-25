@@ -3,6 +3,8 @@
 **Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
 
+**Sonunda elinde:** bir işi yeni bir sohbete taşıyan devir notun.
+
 ## Amaç
 
 Ders sonunda öğrenci:
@@ -89,7 +91,8 @@ kaygılanıyorsa 2. soruyu mutlaka sor. 1. sorunun senaryosunu anlatımda kullan
    a) Ay sonunda faturam fazladan kullandığım kadar artar
       *Yanılgı: her kullanım para. Sabit planda ek kullanımı kendin açmadıkça fatura büyümez.*
    b) Yapay zekâ çalışmaya devam eder ama cevapları kasıtlı olarak yanlış verir
-      *Yanılgı: hak bitince kalite bozulur. Bazı araçlar daha küçük bir modele geçirebilir; bilerek yanlış cevap vermez.*
+      *Yanılgı: hak bitince kalite bozulur. Bazı araçlar daha küçük bir modele geçirebilir; bilerek yanlış cevap
+      vermez.*
    c) Eski sohbetlerim silinir, yer açılınca devam ederim
       *Yanılgı: hak depolama alanıdır. Hak, okunan ve yazılan metinle ilgilidir; saklanan sohbetle değil.*
    d) Hak yenilenene kadar beklerim ya da aracın sunduğu daha küçük modelle sürdürürüm (doğru)
@@ -106,13 +109,15 @@ kaygılanıyorsa 2. soruyu mutlaka sor. 1. sorunun senaryosunu anlatımda kullan
       *Yanılgı: silmek hak kazandırır. Harcanan hak geri gelmez; üstelik teklife dönmen gerekebilir.*
 4. Hakkın hafta ortasında doluyor. Hangi değişiklik işinin kalitesini düşürmeden en çok tasarruf sağlar?
    a) Sonuçları kontrol etmeyi bırakmak; kontrol için yazdığın mesajlar da hak harcıyor
-      *Yanılgı: kontrol israftır. Kontrolün çoğunu sen yaparsın, hak harcamaz; yanlış iş baştan yapılırsa daha çok harcar.*
+      *Yanılgı: kontrol israftır. Kontrolün çoğunu sen yaparsın, hak harcamaz; yanlış iş baştan yapılırsa daha çok
+      harcar.*
    b) Kaynak dosya vermemek; dosya okumak pahalı
       *Yanılgı: malzemeden kısmak kazançtır. Uydurma riski artar (Ders 2). Dosyanın gereken bölümünü vermek yeter.*
    c) Her konuya ayrı sohbet açmak ve dosyanın yalnız gereken sayfalarını vermek (doğru)
       *Okunan gereksiz metin azalır, işe gereken her şey durur.*
    d) Soruları çok kısa yazmak; ne kadar az kelime o kadar az harcama
-      *Yanılgı: kısa istem tasarruftur. Eksik tarif düzeltme turu doğurur (Ders 4); her tur bütün sohbeti yeniden okutur.*
+      *Yanılgı: kısa istem tasarruftur. Eksik tarif düzeltme turu doğurur (Ders 4); her tur bütün sohbeti yeniden
+      okutur.*
 5. Yapay zekâya klasöründeki dosyalardan bir rapor hazırlatıyorsun. İkinci dakikada geçen yılın dosyalarını okuduğunu
    gördün; sen bu yılı istiyordun. Ne yaparsın?
    a) Bitmesini beklerim; başladığı işi yarıda kesmek harcanan hakkı boşa götürür
