@@ -22,8 +22,8 @@ yanlış gittiğini görmek. Bu depo bunu yapar:
   öğretmenin kurallarını yazdık.
 - **Ders senin işinden.** Örnekler ve ödevler senin gerçek işin üzerinden yürür. Yalnız iki derste, hatayı kendin
   bulasın diye içine bilerek hata konmuş hazır bir alıştırma var.
-- **Kısa ve düzenli.** Süreyi sen seçersin: günde 10 dakika da olur, 1–2 saat de. Her ders birkaç test sorusuyla
-  biter; cevabın gerekçesiyle düzeltilir.
+- **Kısa ve düzenli.** Süreyi sen seçersin: günde 10 dakika da olur, 1–2 saat de. Bir ders 20–35 dakika tutar; vaktin
+  daha azsa öğretmen onu iki güne böler. Her ders birkaç test sorusuyla biter; cevabın gerekçesiyle düzeltilir.
 - **Vaat yok.** Öğretmen bilmediğini "bilmiyorum" diye söyler, aracın sınırlarını gizlemez.
 - **İlerlemen sende.** Cevapların ve notların senin bilgisayarında durur (`ilerleme/` klasörü); GitHub'a ya da bize
   gelmez. Ama öğretmen senin yapay zekân olduğu için okuduğu ve yazdığı her şey, her sohbetin gibi, o aracın
@@ -41,7 +41,7 @@ Hangi araçlarda denendi:
 
 | Araç | Durum |
 |---|---|
-| Claude Code (Linux) | Tanışma ve Ders 1 gerçek öğrenciyle; sekiz ders yapay zekânın oynadığı öğrencilerle |
+| Claude Code (Linux; son deneme sürüm 2.1.356, 25 Aralık 2026) | Tanışma ve Ders 1 gerçek öğrenciyle; sekiz ders yapay zekânın oynadığı öğrencilerle |
 | Claude masaüstü uygulaması (Code sekmesi, Cowork) | Denenmedi |
 | Codex uygulaması | Denenmedi |
 

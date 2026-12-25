@@ -27,8 +27,9 @@ repository does that:
   plans and the teacher's rules.
 - **Lessons come from your work.** Examples and homework use your real tasks. Only two lessons add a ready-made exercise
   with mistakes planted in it, so that you find them yourself.
-- **Short and regular.** You choose the length: 10 minutes a day is fine, so is an hour or two. Each lesson ends with a
-  few quiz questions, and every answer is corrected with the reason.
+- **Short and regular.** You choose the length: 10 minutes a day is fine, so is an hour or two. A lesson takes 20–35
+  minutes; if you have less time, the teacher splits it over two days. Each lesson ends with a few quiz questions, and
+  every answer is corrected with the reason.
 - **No promises.** The teacher says "I don't know" when it doesn't, and doesn't hide the tool's limits.
 - **Your progress stays with you.** Your answers and notes are kept on your computer (the `ilerleme/` folder, Turkish for
   "progress"). They don't go to GitHub or to us. But the teacher is your AI, so whatever it reads and writes goes to
@@ -46,7 +47,7 @@ Where it has been tried:
 
 | Tool | Status |
 |---|---|
-| Claude Code (Linux) | Introduction and Lesson 1 with a real student; all eight lessons with AI-played students |
+| Claude Code (Linux; last tried with version 2.1.356, 25 December 2026) | Introduction and Lesson 1 with a real student; all eight lessons with AI-played students |
 | Claude desktop app (Code tab, Cowork) | Not tried |
 | Codex app | Not tried |
 

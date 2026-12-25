@@ -140,6 +140,9 @@ gerçek öğrenci değildir:** sıkılmaz, bırakmaz, düğme aramaz; kuralları
 | 3 | "Bir mesaj, bir iş" kuralı, Ders 4 ve 5 | Kural fazla sıkıydı; ilk gerçek öğrencinin notuna göre sadeleşti |
 | 4 | Sade kural, Ders 4 ve 5, ikişer kişi | 64 öğretmen mesajının 63'ü uydu (puanlayan da yapay zekâ; konuşmalar ayrıca okundu) |
 | 5 | Hazır alıştırmalar, Ders 5 ve 6 | 91 mesajın 89'u uydu. Ders 6'da öğretmen önce sorunları kendisi sayıyordu; soruyla buldurması yazıldı ve sonraki denemede tuttu |
+| 6 | Son kurallarla Ders 1, 2, 3, 7, 8 (biri tanışmadan Ders 5'e geçti); sekiz konuşma | 134 mesajın 127'si uydu. Asıl bulgu süre: "yaklaşık 15 dakika" denen ders 20–35 dakika tutuyor (okunan ve yazılan kelimelerden tahmin) |
+| 7 | Dersi iki güne bölmek: Ders 1, 2, 3, 5, 7; 45 dakikası olanla Ders 6 | 122 mesajın 116'sı uydu. İlk gün 10–23, ikinci gün 9–13 dakika (tahmin). Ders 3'ün uygulaması uzun kaldı, kısaltıldı |
+| 8 | Ders 3'ün kısa uygulaması ve "süreyi aşma" kuralı: Ders 1, 3, 5; beş konuşma | 103 mesajın 98'i uydu. Süre dolunca öğretmen bir denemede kendiliğinden "vaktin var mı?" diye sordu. Ders 3'ün ilk günü yine en uzunu (22–30 dakika) |
 
 - [işlendi] Öğretmen "sen yazıversene"ye uyuyordu. Kural: önce ipucu; acelesi olana hazırını yazma, dersi orada bırak.
 - [işlendi] Yanlış cevabı düzeltirken yeni soru soruyordu; öğrenci itiraz edince soru baştan yazılıyordu.
@@ -147,7 +150,9 @@ gerçek öğrenci değildir:** sıkılmaz, bırakmaz, düğme aramaz; kuralları
 - [işlendi] Tekrar sorusu, "çok emin" olup yanlış yapılan konudan seçilmiyordu; sıra açık yazıldı.
 - [işlendi] Ders 1: dosya gizlice `CLAUDE.md.txt` diye kaydolabiliyor; öğrenci dört mesaj takıldı.
 - Türkçe bilmeyen birinin ilk mesajında öğretmen İngilizceye geçti; İngilizce bir ders baştan sona denenmedi.
-- Son düzeltmelerden sonra yeniden denenmeyen dersler: 1, 2, 3, 7, 8.
+- [işlendi] Ders süresi olduğundan kısa söyleniyordu; 15 dakikası olan öğrenci dersin ortasında kalırdı. Artık 20–35
+  dakika deniyor, vakti 20 dakikadan az olana ders iki güne bölünüyor.
+- [işlendi] Öğretmen Ders 1'i "bir yıldır kullanıyor" diye sona attı. Kural: kullanma süresi seviye değildir.
 
 Düzenek notu: Claude Code, geçici oturum klasöründeki ya da `--restricted` ile açılan `CLAUDE.md`'yi kendiliğinden
 yüklemiyor. Denemeyi normal bir klasörde `--setting-sources project` ile yap.
@@ -181,7 +186,7 @@ Fikirler alındı, metin kopyalanmadı (kaynakların çoğu ticari kullanımı y
 - [x] `kisisel/` ve `ilerleme/` hiçbir commit'te yok.
 - [x] Commit e-postası GitHub'ın gizli adresi (bu depoda ayarlı).
 - [ ] Lisans seçildi.
-- [ ] README'de denenen araçlar ve sürümleri (araçlar var, sürümler yok).
+- [x] README'de denenen araçlar ve sürümleri (Claude Code 2.1.356).
 - [x] Denenmemiş dersler "taslak" diye işaretli.
 - [ ] `gelistirme/arastirma/` gözden geçirildi: ücretli kurs satıcılarını adıyla anıyor. Hiçbir commit'te yok. Öneri
       (25.12): klasör `kisisel/`'e taşınsın; dersler ona dayanmıyor, adları ayıklamak gereksiz iş.

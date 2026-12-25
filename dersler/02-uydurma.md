@@ -1,6 +1,6 @@
 # Ders 2: Yapay zekâ nasıl çalışır, neden uydurur?
 
-**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı öğrencilerle birkaç tur denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
 
 **Sonunda elinde:** sık sorduğun bir sorunun, uydurma riskini azaltan yeni hâli.

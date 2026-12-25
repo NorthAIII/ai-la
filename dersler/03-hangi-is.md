@@ -1,9 +1,9 @@
 # Ders 3: Hangi iş verilir, hangisi verilmez?
 
-**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı öğrencilerle birkaç tur denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
 
-**Sonunda elinde:** kendi işlerinden 3–4'ünün listesi: hangisini verirsin, hangisini bölersin, neyi sen kontrol edersin.
+**Sonunda elinde:** kendi işlerinden 2–4'ünün listesi: hangisini verirsin, hangisini bölersin, neyi sen kontrol edersin.
 
 ## Amaç
 
@@ -52,19 +52,22 @@ Ders sonunda öğrenci:
 
 ## Uygulama
 
-Öğrenci kendi işinden 3–4 iş yazar: yapay zekâya zaten verdiği ya da vermeyi düşündüğü işler. Her biri için iki
-soruyu kendisi cevaplar (kontrol edebilir miyim, yanlışın bedeli ne) ve işi dört durumdan birine koyar. Öğretmen
-yerleştirmeyi yapmaz; yalnız "bunu nasıl kontrol edeceksin, somut olarak?" diye sorar.
+Öğrenci kendi işinden 3–4 iş yazar (ders iki güne bölünüyorsa 2 iş yeter): yapay zekâya zaten verdiği ya da vermeyi
+düşündüğü işler. Her biri için iki soruyu kendisi cevaplar (kontrol edebilir miyim, yanlışın bedeli ne) ve işi dört
+durumdan birine koyar. Öğretmen yerleştirmeyi yapmaz; yalnız "bunu nasıl kontrol edeceksin, somut olarak?" diye
+sorar.
 
-Bu adımı atlama; süre azsa iş sayısını azalt. İki soruyu ayrı mesajlarda sor.
+Bu adımı atlama. İki soruyu ayrı mesajlarda sor, ama her birini bütün işler için birden (iş başına bir satır); iş iş
+sorunca uygulama iki katına çıkıyor. Ek soru yalnız cevabı "okurum, bakarım" diye belirsiz kalan işe.
 
 Sonra "kontrol edemem, bedel yüksek" durumuna düşen bir işi parçalara ayırır (parça: işin ayrı ayrı yapılabilen
 adımları): hangi parçası yapay zekâya verilebilir, hangisi onda ya da işi bilen birinde kalır? Listesinde böyle bir
 iş yoksa öğretmen herkesin karşılaştığı bir örnek verir (vergi rakamı, ilaç, kira sözleşmesi), parçaları yine öğrenci
 ayırır.
 
-Son olarak "verilir" dediği küçük bir işi ayrı bir oturumda dener ve süreyi tutar (istem + bekleme + kontrol). Derse
-dönüp kendisi yapsa daha mı hızlı olurdu, onu söyler.
+Son olarak "verilir" dediği küçük bir işi ayrı bir oturumda dener ve süreyi tutar (istem + bekleme + kontrol).
+Derse dönünce önce kaç dakika sürdüğünü ve kontrolde ne bulduğunu sor; kendisi yapsa ne kadar süreceğini ayrı
+mesajda.
 
 ## Soru havuzu
 

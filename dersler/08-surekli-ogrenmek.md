@@ -1,6 +1,6 @@
 # Ders 8: Kendi kullanımına bakmak ve öğrenmeyi sürdürmek
 
-**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı iki ayrı öğrenciyle denendi ve düzeltildi; gerçek bir
+**Durum:** taslak. 25.12.2026'da yapay zekânın oynadığı öğrencilerle birkaç tur denendi ve düzeltildi; gerçek bir
 öğrenciyle henüz denenmedi.
 
 **Sonunda elinde:** gelecek hafta deneyeceğin tek alışkanlık, kendi cümlenle yazılmış.
