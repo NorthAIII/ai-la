@@ -95,4 +95,4 @@ klasörünü de öğretmen söyleyince aç.
 
 ## Lisans
 
-Yayından önce seçilecek.
+Henüz seçilmedi; duyurudan önce seçilecek.

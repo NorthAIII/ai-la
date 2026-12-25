@@ -143,6 +143,7 @@ gerçek öğrenci değildir:** sıkılmaz, bırakmaz, düğme aramaz; kuralları
 | 6 | Son kurallarla Ders 1, 2, 3, 7, 8 (biri tanışmadan Ders 5'e geçti); sekiz konuşma | 134 mesajın 127'si uydu. Asıl bulgu süre: "yaklaşık 15 dakika" denen ders 20–35 dakika tutuyor (okunan ve yazılan kelimelerden tahmin) |
 | 7 | Dersi iki güne bölmek: Ders 1, 2, 3, 5, 7; 45 dakikası olanla Ders 6 | 122 mesajın 116'sı uydu. İlk gün 10–23, ikinci gün 9–13 dakika (tahmin). Ders 3'ün uygulaması uzun kaldı, kısaltıldı |
 | 8 | Ders 3'ün kısa uygulaması ve "süreyi aşma" kuralı: Ders 1, 3, 5; beş konuşma | 103 mesajın 98'i uydu. Süre dolunca öğretmen bir denemede kendiliğinden "vaktin var mı?" diye sordu. Ders 3'ün ilk günü yine en uzunu (22–30 dakika) |
+| 9 | Yayından sonra, gerçek adresten: boş klasör, README'deki cümle, tanışma ve Ders 1. Git'li (iki güne bölünmüş) ve Git'siz (tek gün) | Kurulum iki yolla da çalıştı, klasör dışına dokunulmadı; "auto" izin ayarında da engellenmedi. 49 mesajın 47'si uydu. Kurulum ve tanışma 7–14 dakika, üstüne ders (tahmin) |
 
 - [işlendi] Öğretmen "sen yazıversene"ye uyuyordu. Kural: önce ipucu; acelesi olana hazırını yazma, dersi orada bırak.
 - [işlendi] Yanlış cevabı düzeltirken yeni soru soruyordu; öğrenci itiraz edince soru baştan yazılıyordu.
@@ -164,19 +165,21 @@ Fikirler alındı, metin kopyalanmadı (kaynakların çoğu ticari kullanımı y
 1. **Hatayı öğrenciye buldurmak:** `alistirma/`. Ders 5'te içinde üç hata olan bir tablo, Ders 6'da kötü temizlenmiş bir
    mesaj. Öğrencinin kendi kısa listesinde hata çıkmayabiliyor; o zaman hata bulmayı hiç yaşamıyor.
 2. **Tek cümleyle kurulum:** `KURULUM.md`. Boş klasör seçilir, tek cümle yapıştırılır, tanışma aynı sohbette başlar.
-   Linux'ta Claude Code ile denendi: Git'li, Git'siz (ZIP), gizli klasörlü ve dolu klasör. Asıl adresle uçtan uca deneme
-   ancak yayından sonra yapılabilir, çünkü dosya henüz GitHub'da değil.
+   Linux'ta Claude Code ile denendi: Git'li, Git'siz (ZIP), gizli klasörlü ve dolu klasör. 25.12'de yayından sonra gerçek
+   adresten de denendi, Git'li ve Git'siz (tur 9).
 3. **"Sonunda elinde":** her dersin başında tek somut ürün. Öğretmen onu öğrencinin sözleriyle
    `ilerleme/elimdekiler.md`'de biriktirir.
 
 ## Sonra
 
-- **Yayından hemen sonra:** README'deki kurulum cümlesini gerçek adresle bir kez denemek; Windows ve Mac'te denemek.
+- **Kurulumu Windows ve Mac'te denemek.** Linux'ta gerçek adresle denendi (25.12).
 - Kontrol dersini (Ders 5) öne almak: çok kullanıp hiç denetlemeyen öğrenci için gerekebilir. Bugün öğretmen kişiye göre
   öne alabiliyor.
 - Ders 6'daki KVKK ve izin cümlelerini hukuk bilen birine okutmak.
 - Ders 6'ya gizli talimat (istem enjeksiyonu) ve bağlantı izinleri; seçmeli derslere uygun.
-- Claude masaüstü (Code sekmesi, Cowork) ve Codex uygulamasında elle deneme.
+- Claude masaüstü (Code sekmesi, Cowork) ve Codex uygulamasında elle deneme. Code sekmesi için resmî belgeden (25.12,
+  denenmedi): ücretli plan ister; Git şart değil; "Worktree" kapalı gelir, açılırsa `ilerleme/` ayrı bir kopyada kalır ve
+  ertesi gün görünmez.
 - Araç izin veriyorsa şıkları tıklanır göstermek; ileride ChatGPT ya da Claude eklentisi olarak dağıtım.
 
 ## Yayın öncesi kontrol listesi
